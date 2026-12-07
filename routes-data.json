@@ -1056,6 +1056,171 @@
       "note": "Scarlet High Clerist（1839），63级野外稀有精英，不是通灵或斯坦副本Boss；不保证固定刷新时间。",
       "url": "https://db.icy-veins.com/wow-forever/npcs/1839",
       "category": "other"
+    },
+    "通灵塔内的天灾资料": {
+      "name": "通灵塔内的天灾资料",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "main",
+      "type": "objective",
+      "order": 35,
+      "location": "亡灵区通灵塔内部",
+      "note": "随三塔路线搜索并拾取任务资料；需要已接《活跃的探子》。不是某个Boss直接掉落装备。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/5213",
+      "category": "dungeon"
+    },
+    "爱与家庭 · 血色堡垒取画": {
+      "name": "爱与家庭 · 血色堡垒取画",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "optional",
+      "type": "objective",
+      "order": 16,
+      "location": "血色堡垒内的双月画后",
+      "note": "弗丁任务链的副本取物步骤，需要已接《爱与家庭》；普通刷本队可能不拾取。不是击杀Boss领取成品。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/5848",
+      "category": "dungeon"
+    },
+    "阿塔拉利恩": {
+      "name": "阿塔拉利恩",
+      "destination": "阿塔哈卡神庙",
+      "route": "optional",
+      "type": "trigger",
+      "order": 5,
+      "location": "底层雕像祭坛",
+      "note": "底层祭坛守卫，按雕像机关触发；普通上层尾王路线可能跳过，非随机稀有。德鲁伊任务在此取得腐烂藤蔓。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/9053",
+      "category": "dungeon"
+    },
+    "瓦罗克斯·暗蹄": {
+      "name": "瓦罗克斯·暗蹄",
+      "destination": "黑喉要塞",
+      "route": "main",
+      "type": "normal",
+      "order": 60,
+      "location": "地下最终首领区域",
+      "note": "黑喉要塞最终首领，常规地下路线、非稀有。《光复黑喉》在此取得任务头颅，戒指需回交任务。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/92065",
+      "category": "dungeon"
+    },
+    "黑暗水晶 · 枯竭水晶碎片": {
+      "name": "黑暗水晶 · 枯竭水晶碎片",
+      "destination": "塑造者之台",
+      "route": "optional",
+      "type": "objective",
+      "order": 55,
+      "location": "无色水晶附近",
+      "note": "接取部落《黑暗水晶》后收集无色水晶旁的枯竭水晶碎片。具体路线按任务地图；不是最终Boss直接掉落三叉戟。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/95926",
+      "category": "dungeon"
+    },
+    "辛德拉图书馆 · 北区入口": {
+      "name": "辛德拉图书馆 · 北区入口",
+      "destination": "厄运之槌 · 北区",
+      "route": "optional",
+      "type": "turnin",
+      "order": 5,
+      "location": "辛德拉图书馆／博学者庭院",
+      "note": "同一图书馆的入口路线，可择一路前往，无需把北、西两翼都清完；先确认钥匙与队伍路线。这里只接交任务，不是战斗首领。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/7506",
+      "category": "dungeon"
+    },
+    "辛德拉图书馆 · 西区入口": {
+      "name": "辛德拉图书馆 · 西区入口",
+      "destination": "厄运之槌 · 西区",
+      "route": "optional",
+      "type": "turnin",
+      "order": 5,
+      "location": "辛德拉图书馆／博学者庭院",
+      "note": "同一图书馆的入口路线，可择一路前往，无需把北、西两翼都清完；先确认钥匙与队伍路线。这里只接交任务，不是战斗首领。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/7506",
+      "category": "dungeon"
+    },
+    "厄运北食人魔 · 任务战珠": {
+      "name": "厄运北食人魔 · 任务战珠",
+      "destination": "厄运之槌 · 北区",
+      "route": "optional",
+      "type": "trash",
+      "order": 15,
+      "location": "北区食人魔区域",
+      "note": "《法尔林的复仇》收集食人魔珠串的可选地点；也可去黑下，合计25个即可。杀食人魔会与部分贡品安排冲突，先告知队伍。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "category": "dungeon"
+    },
+    "黑下食人魔 · 任务战珠": {
+      "name": "黑下食人魔 · 任务战珠",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "trash",
+      "order": 11,
+      "location": "欧莫克所在的尖石食人魔区域",
+      "note": "《法尔林的复仇》收集食人魔珠串的可选地点；也可去厄运北，合计25个即可。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "category": "dungeon"
+    },
+    "厄运西亡灵 · 游荡鬼灵的精华": {
+      "name": "厄运西亡灵 · 游荡鬼灵的精华",
+      "destination": "厄运之槌 · 西区",
+      "route": "optional",
+      "type": "trash",
+      "order": 18,
+      "location": "艾德雷斯亡灵区域",
+      "note": "《旗帜上的附魔》的任务材料掉落；需已接任务。不是通灵学院的亡灵。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8950",
+      "category": "dungeon"
+    },
+    "塞尔德林小队 · 挑战之旗": {
+      "name": "塞尔德林小队 · 挑战之旗",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "summon",
+      "order": 21,
+      "location": "法律之环／竞技场",
+      "note": "T0.5第三阶段任务插旗召唤事件；不是普通随机竞技场首领。入场前确认队伍任务和插旗步骤。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/9015",
+      "category": "dungeon"
+    },
+    "伊森迪奥斯": {
+      "name": "伊森迪奥斯",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 35,
+      "location": "黑铁砧／黑色宝库附近",
+      "note": "普通火元素首领，非稀有；入口监狱或竞技场速刷路线可能不经过。T0.5第四阶段《烈焰之王》需要余炭。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8961",
+      "category": "dungeon"
+    },
+    "库尔莫克": {
+      "name": "库尔莫克",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "summon",
+      "order": 36,
+      "location": "莱斯·霜语房间",
+      "note": "T0.5第四阶段的可能分支，用任务火盆召唤。仅在本人日志分配此分支时需要；不是每人必打。",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "category": "dungeon"
+    },
+    "黑下兽人 · 黑石护腕": {
+      "name": "黑下兽人 · 黑石护腕",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "trash",
+      "order": 27,
+      "location": "副本内黑石兽人区域",
+      "note": "《最后的准备》收集黑石护腕的可选区域；上、下层合计40个即可，无需两边各刷40个。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8994",
+      "category": "dungeon"
+    },
+    "黑上兽人 · 黑石护腕": {
+      "name": "黑上兽人 · 黑石护腕",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "optional",
+      "type": "trash",
+      "order": 27,
+      "location": "副本内黑石兽人区域",
+      "note": "《最后的准备》收集黑石护腕的可选区域；上、下层合计40个即可，无需两边各刷40个。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8994",
+      "category": "dungeon"
     }
   },
   "items": {
@@ -1088,6 +1253,29 @@
         "url": "https://db.icy-veins.com/wow-forever/quests/4974",
         "encounters": [
           "大酋长雷德·黑手"
+        ],
+        "dungeonSteps": [
+          {
+            "key": "欧莫克大王",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "指挥官沃恩",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "维姆萨拉克",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          }
         ]
       }
     },
@@ -1100,6 +1288,29 @@
         "url": "https://db.icy-veins.com/wow-forever/quests/4974",
         "encounters": [
           "大酋长雷德·黑手"
+        ],
+        "dungeonSteps": [
+          {
+            "key": "欧莫克大王",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "指挥官沃恩",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "维姆萨拉克",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          }
         ]
       }
     },
@@ -1112,6 +1323,29 @@
         "url": "https://db.icy-veins.com/wow-forever/quests/4974",
         "encounters": [
           "大酋长雷德·黑手"
+        ],
+        "dungeonSteps": [
+          {
+            "key": "欧莫克大王",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "指挥官沃恩",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          },
+          {
+            "key": "维姆萨拉克",
+            "name": "高图斯的命令（前置）",
+            "text": "《为部落而战！》的前置需要先完成黑下《高图斯的命令》：欧莫克、沃恩、维姆萨拉克及重要的黑石文件；之后经《伊崔格的智慧》接黑上雷德任务。已完成则无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/4903"
+          }
         ]
       }
     },
@@ -1184,57 +1418,147 @@
         "url": "https://db.icy-veins.com/wow-forever/quests/7462",
         "encounters": [
           "托塞德林王子"
+        ],
+        "dungeonSteps": [
+          {
+            "key": "伊莫塔尔",
+            "name": "伊莫塔尔的疯狂（前置）",
+            "text": "按《辛德拉的宝藏》前置任务关闭五座水晶塔，击杀伊莫塔尔，再处理托塞德林王子，继续领取宝藏任务奖励。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/7461"
+          }
         ]
       }
     },
     "18470": {
       "quest": {
-        "id": "翡翠梦境……",
+        "id": "7506",
         "name": "翡翠梦境……",
         "zone": "厄运之槌 · 职业书任务",
         "chain": "取得德鲁伊职业书《翡翠梦境……》，前往辛德拉图书馆交付同名任务领取职业饰品；书籍可交易，成品不能按 Boss 掉落刷。",
-        "url": "https://wowhandbook.com/zh/zones/dungeons/dire-maul/#quest-7506",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/7506",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "辛德拉图书馆 · 北区入口",
+            "name": "翡翠梦境……",
+            "text": "准备《翡翠梦境》职业书（可买未使用书），择一路进入辛德拉图书馆交同名任务领取皇家徽记；徽记本身不能拍卖行买，也不要求先杀指定Boss。",
+            "role": "turnin",
+            "url": "https://db.icy-veins.com/wow-forever/quests/7506"
+          },
+          {
+            "key": "辛德拉图书馆 · 西区入口",
+            "name": "翡翠梦境……",
+            "text": "准备《翡翠梦境》职业书（可买未使用书），择一路进入辛德拉图书馆交同名任务领取皇家徽记；徽记本身不能拍卖行买，也不要求先杀指定Boss。",
+            "role": "turnin",
+            "url": "https://db.icy-veins.com/wow-forever/quests/7506"
+          }
+        ]
       }
     },
     "22150": {
       "quest": {
-        "id": "法尔林的复仇",
+        "id": "8949",
         "name": "法尔林的复仇",
         "zone": "厄运之槌 · 图书馆",
         "chain": "法尔林·树影的 T0.5 链中间任务，收集厄运／黑石塔食人魔战珠后交付；珠串为任务奖励。",
-        "url": "https://wowhandbook.com/zh/zones/dungeons/dire-maul/#quest-8949",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "瑞文戴尔男爵",
+            "name": "死人的请求（45分钟救人）",
+            "text": "T0.5第三阶段，先接任务；按计时要求击杀男爵并救出伊思达，完成《生命的证据》后继续安泰恩链。已完成的前置不用重做。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/8945",
+            "stage": 3
+          },
+          {
+            "key": "厄运北食人魔 · 任务战珠",
+            "name": "法尔林的复仇",
+            "text": "厄运北或黑下的食人魔可掉任务珠串，累计25个后交给辛德拉图书馆法尔林·树影；两处任选，不要求都刷。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/8949"
+          },
+          {
+            "key": "黑下食人魔 · 任务战珠",
+            "name": "法尔林的复仇",
+            "text": "厄运北或黑下的食人魔可掉任务珠串，累计25个后交给辛德拉图书馆法尔林·树影；两处任选，不要求都刷。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/8949"
+          },
+          {
+            "key": "辛德拉图书馆 · 北区入口",
+            "name": "法尔林的复仇",
+            "text": "到辛德拉图书馆接交任务；需要先把T0.5第三阶段推进到《安泰恩的老朋友》。收齐珠串后领取食人魔的力量珠串等任选奖励。",
+            "role": "turnin",
+            "url": "https://db.icy-veins.com/wow-forever/quests/8949"
+          },
+          {
+            "key": "辛德拉图书馆 · 西区入口",
+            "name": "法尔林的复仇",
+            "text": "到辛德拉图书馆接交任务；需要先把T0.5第三阶段推进到《安泰恩的老朋友》。收齐珠串后领取食人魔的力量珠串等任选奖励。",
+            "role": "turnin",
+            "url": "https://db.icy-veins.com/wow-forever/quests/8949"
+          }
+        ]
       }
     },
     "22272": {
       "quest": {
-        "id": "更好的材料",
+        "id": "9053",
         "name": "更好的材料",
         "zone": "德鲁伊职业任务／阿塔哈卡神庙",
         "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
-        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/9053",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "阿塔拉利恩",
+            "name": "更好的材料",
+            "text": "先完成德鲁伊50级职业任务前序，击败底层祭坛守卫取得腐烂藤蔓，回安戈洛环形山托尔瓦·寻路者处交任务；三件奖励任选其一。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/9053"
+          }
+        ]
       }
     },
     "22274": {
       "quest": {
-        "id": "更好的材料",
+        "id": "9053",
         "name": "更好的材料",
         "zone": "德鲁伊职业任务／阿塔哈卡神庙",
         "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
-        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/9053",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "阿塔拉利恩",
+            "name": "更好的材料",
+            "text": "先完成德鲁伊50级职业任务前序，击败底层祭坛守卫取得腐烂藤蔓，回安戈洛环形山托尔瓦·寻路者处交任务；三件奖励任选其一。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/9053"
+          }
+        ]
       }
     },
     "22458": {
       "quest": {
-        "id": "更好的材料",
+        "id": "9053",
         "name": "更好的材料",
         "zone": "德鲁伊职业任务／阿塔哈卡神庙",
         "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
-        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/9053",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "阿塔拉利恩",
+            "name": "更好的材料",
+            "text": "先完成德鲁伊50级职业任务前序，击败底层祭坛守卫取得腐烂藤蔓，回安戈洛环形山托尔瓦·寻路者处交任务；三件奖励任选其一。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/9053"
+          }
+        ]
       }
     },
     "263411": {
@@ -1259,22 +1583,40 @@
     },
     "15411": {
       "quest": {
-        "id": "在梦中",
+        "id": "5944",
         "name": "在梦中",
         "zone": "东／西瘟疫之地",
         "chain": "提里奥·弗丁任务链最终段「在梦中」；完成前序及壁炉谷护送后选择奖励。",
-        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/western-plaguelands/",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/5944",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "爱与家庭 · 血色堡垒取画",
+            "name": "爱与家庭（前置）",
+            "text": "先把弗丁链推进到《爱与家庭》，进入血色堡垒取画；之后继续《寻找麦兰达》等步骤，最终完成壁炉谷《在梦中》护送并选择奖励。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/5848"
+          }
+        ]
       }
     },
     "16058": {
       "quest": {
-        "id": "在梦中",
+        "id": "5944",
         "name": "在梦中",
         "zone": "东／西瘟疫之地",
         "chain": "提里奥·弗丁任务链最终段「在梦中」；完成前序及壁炉谷护送后选择奖励。",
-        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/western-plaguelands/",
-        "encounters": []
+        "url": "https://db.icy-veins.com/wow-forever/quests/5944",
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "爱与家庭 · 血色堡垒取画",
+            "name": "爱与家庭（前置）",
+            "text": "先把弗丁链推进到《爱与家庭》，进入血色堡垒取画；之后继续《寻找麦兰达》等步骤，最终完成壁炉谷《在梦中》护送并选择奖励。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/5848"
+          }
+        ]
       }
     },
     "15855": {
@@ -1344,7 +1686,16 @@
         "zone": "黑喉要塞 · 副本任务",
         "chain": "接取并完成「光复黑喉」（92065），任务奖励中任选一枚戒指；具体目标打开任务依据查询。",
         "url": "https://db.icy-veins.com/wow-forever/quests/92065",
-        "encounters": []
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "瓦罗克斯·暗蹄",
+            "name": "光复黑喉",
+            "text": "先完成黑喉相关前序并接取《光复黑喉》，击杀瓦罗克斯·暗蹄取头颅，再回怒吼守门人交任务选择奖励。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/92065"
+          }
+        ]
       }
     },
     "260219": {
@@ -1354,7 +1705,16 @@
         "zone": "黑喉要塞 · 副本任务",
         "chain": "接取并完成「光复黑喉」（92065），任务奖励中任选一枚戒指；具体目标打开任务依据查询。",
         "url": "https://db.icy-veins.com/wow-forever/quests/92065",
-        "encounters": []
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "瓦罗克斯·暗蹄",
+            "name": "光复黑喉",
+            "text": "先完成黑喉相关前序并接取《光复黑喉》，击杀瓦罗克斯·暗蹄取头颅，再回怒吼守门人交任务选择奖励。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/92065"
+          }
+        ]
       }
     },
     "279910": {
@@ -1364,7 +1724,16 @@
         "zone": "塑造者之台 · 部落副本任务",
         "chain": "完成部落副本任务「黑暗水晶」（The Dark Crystal，95926）领取任选奖励；任务位置与目标见任务依据。",
         "url": "https://db.icy-veins.com/wow-forever/quests/95926",
-        "encounters": []
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "黑暗水晶 · 枯竭水晶碎片",
+            "name": "黑暗水晶",
+            "text": "部落先向幽暗城大药剂师法拉尼尔接《黑暗水晶》，在塑造者之台无色水晶附近拾取任务碎片；返回交任务选择奖励。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/95926"
+          }
+        ]
       }
     },
     "19106": {
@@ -1738,7 +2107,16 @@
         "zone": "东瘟疫之地／斯坦索姆亡灵区",
         "chain": "血肉不会撒谎5212→活跃的探子5213；从DK区通灵塔取天灾资料回圣光之愿礼拜堂交贝蒂娜，和黎明符文二选一。",
         "url": "https://db.icy-veins.com/wow-forever/quests/5213",
-        "encounters": []
+        "encounters": [],
+        "dungeonSteps": [
+          {
+            "key": "通灵塔内的天灾资料",
+            "name": "活跃的探子",
+            "text": "先完成《血肉不会撒谎》并接取《活跃的探子》，进入亡灵区通灵塔找天灾资料；回贝蒂娜处交任务选择黎明之印。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/5213"
+          }
+        ]
       }
     },
     "260211": {
@@ -2154,5 +2532,152 @@
       ]
     ],
     "source": "https://db.icy-veins.com/wow-forever/items/16714"
+  },
+  "upgradeSteps": [
+    {
+      "key": "瑞文戴尔男爵",
+      "name": "死人的请求（45分钟救人）",
+      "text": "T0.5第三阶段，先接任务；按计时要求击杀男爵并救出伊思达，完成《生命的证据》后继续安泰恩链。已完成的前置不用重做。",
+      "role": "prerequisite",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8945",
+      "stage": 3
+    },
+    {
+      "key": "厄运北食人魔 · 任务战珠",
+      "name": "法尔林的复仇",
+      "text": "厄运北或黑下的食人魔可掉任务珠串，累计25个后交给辛德拉图书馆法尔林·树影；两处任选，不要求都刷。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "stage": 3
+    },
+    {
+      "key": "黑下食人魔 · 任务战珠",
+      "name": "法尔林的复仇",
+      "text": "厄运北或黑下的食人魔可掉任务珠串，累计25个后交给辛德拉图书馆法尔林·树影；两处任选，不要求都刷。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "stage": 3
+    },
+    {
+      "key": "辛德拉图书馆 · 北区入口",
+      "name": "法尔林的复仇",
+      "text": "到辛德拉图书馆接交任务；需要先把T0.5第三阶段推进到《安泰恩的老朋友》。收齐珠串后领取食人魔的力量珠串等任选奖励。",
+      "role": "turnin",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "stage": 3
+    },
+    {
+      "key": "辛德拉图书馆 · 西区入口",
+      "name": "法尔林的复仇",
+      "text": "到辛德拉图书馆接交任务；需要先把T0.5第三阶段推进到《安泰恩的老朋友》。收齐珠串后领取食人魔的力量珠串等任选奖励。",
+      "role": "turnin",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8949",
+      "stage": 3
+    },
+    {
+      "key": "厄运西亡灵 · 游荡鬼灵的精华",
+      "name": "旗帜上的附魔",
+      "text": "已接任务后取得游荡鬼灵的精华；另备黑暗符文和大块魔光碎片，回法尔林处制旗。可交易材料可以买，不额外列成必刷副本。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8950",
+      "stage": 3
+    },
+    {
+      "key": "塞尔德林小队 · 挑战之旗",
+      "name": "挑战",
+      "text": "在竞技场指定处插挑战之旗，完成塞尔德林事件；随后回安泰恩、莫克瓦尔交任务及本阶段底装。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/9015",
+      "stage": 3
+    },
+    {
+      "key": "伊森迪奥斯",
+      "name": "烈焰之王",
+      "text": "取得伊森迪奥斯的余炭；还需黑上艾博希尔灰烬、燃烧平原执行官灰烬与空火盆。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8961",
+      "stage": 4
+    },
+    {
+      "key": "烈焰卫士艾博希尔",
+      "name": "烈焰之王",
+      "text": "取得艾博希尔灰烬，按日志准备其余材料回伯德雷交付。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8961",
+      "stage": 4
+    },
+    {
+      "key": "伊萨利恩",
+      "name": "瓦塔拉克饰品的左瓣／右瓣",
+      "text": "条件分支：只在本人的任务日志要求此首领时前往；先完成指定材料，再用对应火盆召唤。左右瓣分别核对，不需要把四处全部刷完。",
+      "role": "branch",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "stage": 4
+    },
+    {
+      "key": "莫尔·灰蹄",
+      "name": "瓦塔拉克饰品的左瓣／右瓣",
+      "text": "条件分支：只在本人的任务日志要求此首领时前往；先完成指定材料，再用对应火盆召唤。左右瓣分别核对，不需要把四处全部刷完。",
+      "role": "branch",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "stage": 4
+    },
+    {
+      "key": "贾林／索托斯",
+      "name": "瓦塔拉克饰品的左瓣／右瓣",
+      "text": "条件分支：只在本人的任务日志要求此首领时前往；先完成指定材料，再用对应火盆召唤。左右瓣分别核对，不需要把四处全部刷完。",
+      "role": "branch",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "stage": 4
+    },
+    {
+      "key": "库尔莫克",
+      "name": "瓦塔拉克饰品的左瓣／右瓣",
+      "text": "条件分支：只在本人的任务日志要求此首领时前往；先完成指定材料，再用对应火盆召唤。左右瓣分别核对，不需要把四处全部刷完。",
+      "role": "branch",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "stage": 4
+    },
+    {
+      "key": "黑下兽人 · 黑石护腕",
+      "name": "最后的准备",
+      "text": "黑上或黑下兽人收集黑石护腕，总计40个；另备超级能量合剂1瓶，上交而非喝掉。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8994",
+      "stage": 4
+    },
+    {
+      "key": "黑上兽人 · 黑石护腕",
+      "name": "最后的准备",
+      "text": "黑上或黑下兽人收集黑石护腕，总计40个；另备超级能量合剂1瓶，上交而非喝掉。",
+      "role": "objective",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8994",
+      "stage": 4
+    },
+    {
+      "key": "瓦塔拉克公爵",
+      "name": "瓦塔拉克公爵",
+      "text": "携任务火盆在比斯巨兽房间召唤并击败公爵，按日志使用饰品并与灵魂对话；完成伯德雷收尾后回主城领取头、胸。",
+      "role": "objective",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "stage": 4
+    }
+  ],
+  "questDungeonAudit": {
+    "date": "2026-12-07",
+    "note": "副本任务、前置、拾取与交付均双重归类；不把任务奖励当Boss成品掉落。T0.5只列截至目标阶段的步骤，条件分支不等于全部必做。",
+    "sources": [
+      "https://db.icy-veins.com/wow-forever/quests/9053",
+      "https://db.icy-veins.com/wow-forever/quests/7506",
+      "https://db.icy-veins.com/wow-forever/quests/8949",
+      "https://db.icy-veins.com/wow-forever/quests/92065",
+      "https://db.icy-veins.com/wow-forever/quests/95926",
+      "https://db.icy-veins.com/wow-forever/quests/5213",
+      "https://db.icy-veins.com/wow-forever/quests/5848",
+      "https://db.icy-veins.com/wow-forever/quests/5944",
+      "https://db.icy-veins.com/wow-forever/quests/7461",
+      "https://db.icy-veins.com/wow-forever/quests/4974",
+      "https://wowhandbook.com/zh/endgame/t05-upgrade/"
+    ]
   }
 }
