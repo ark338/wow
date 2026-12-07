@@ -1,0 +1,2153 @@
+{
+  "date": "2026-12-07",
+  "encounters": {
+    "弗雷斯特恩": {
+      "name": "弗雷斯特恩",
+      "destination": "斯坦索姆 · 公共街区",
+      "route": "optional",
+      "type": "rare",
+      "order": 10,
+      "location": "节日小道／市场区；血色堡垒之外",
+      "note": "稀有精英，有多个遭遇位置。需额外检查公共街区；只跟血色直通队或后门 DK 队不能保证遇到。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10558",
+      "category": "dungeon"
+    },
+    "不可宽恕者": {
+      "name": "不可宽恕者",
+      "destination": "斯坦索姆 · 公共街区",
+      "route": "optional",
+      "type": "trigger",
+      "order": 20,
+      "location": "市场区连接拱廊，通往亡灵路线的公共通道",
+      "note": "经过对应通道触发幽灵事件；不是随机稀有。血色堡垒直通队可能跳过。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10516",
+      "category": "dungeon"
+    },
+    "巴瑟拉斯镇长": {
+      "name": "巴瑟拉斯镇长",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "optional",
+      "type": "normal",
+      "order": 10,
+      "location": "仆从入口附近／逃跑后的内区位置",
+      "note": "从仆从入口（后门）进入会触发逃跑，之后在内区寻找；原位置没人不代表没有刷新。属于可选击杀。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10435",
+      "category": "dungeon"
+    },
+    "石脊": {
+      "name": "石脊",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "optional",
+      "type": "rare",
+      "order": 20,
+      "location": "亡灵街道、通灵塔附近巡逻",
+      "note": "稀有石像鬼，需要沿亡灵街区检查；不是血色堡垒首领，不保证每趟刷新。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10809",
+      "category": "dungeon"
+    },
+    "苍白的玛勒基": {
+      "name": "苍白的玛勒基",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "main",
+      "type": "normal",
+      "order": 30,
+      "location": "三座通灵塔之一",
+      "note": "男爵路线需要清理全部三座塔的首领及侍僧；不能只杀玛勒基便直接去尾王。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10438",
+      "category": "dungeon"
+    },
+    "吞咽者拉姆斯登": {
+      "name": "吞咽者拉姆斯登",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "main",
+      "type": "trigger",
+      "order": 40,
+      "location": "屠宰广场",
+      "note": "完成三塔后进入广场，清掉憎恶触发拉姆斯登；这是主线事件，不需要专属召唤任务。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10439",
+      "category": "dungeon"
+    },
+    "瑞文戴尔男爵": {
+      "name": "瑞文戴尔男爵",
+      "destination": "斯坦索姆 · DK 区（亡灵区）",
+      "route": "main",
+      "type": "normal",
+      "order": 50,
+      "location": "屠宰场最终房间",
+      "note": "完成三塔、憎恶、拉姆斯登及后续守卫事件后进入尾王房。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10440",
+      "category": "dungeon"
+    },
+    "炮手威利": {
+      "name": "炮手威利",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "血色堡垒炮台",
+      "note": "从正门公共街区进入血色堡垒，沿血色路线推进；不是 DK 区。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10997",
+      "category": "dungeon"
+    },
+    "巴纳扎尔": {
+      "name": "巴纳扎尔",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "main",
+      "type": "normal",
+      "order": 20,
+      "location": "血色堡垒末段，达索汉房间",
+      "note": "血色区尾王遭遇，达索汉的后续形态；与男爵所在的 DK 区是两条路线。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10813",
+      "category": "dungeon"
+    },
+    "贾林／索托斯": {
+      "name": "贾林／索托斯",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "optional",
+      "type": "summon",
+      "order": 30,
+      "location": "巴纳扎尔／达索汉房间",
+      "note": "T0.5 第 4 阶段相关火盆召唤，队伍中需有人具备召唤条件。完成双首领事件后领取传家宝奖励；普通清本不会自然出现。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8968",
+      "category": "dungeon"
+    },
+    "烈焰卫士艾博希尔": {
+      "name": "烈焰卫士艾博希尔",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "main",
+      "type": "trigger",
+      "order": 10,
+      "location": "前段封印祭坛",
+      "note": "先清入口大厅符文房，再处理控制者并完成祭坛解封；属于常规事件，不是任务火盆召唤。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9816",
+      "category": "dungeon"
+    },
+    "杰德": {
+      "name": "杰德",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "optional",
+      "type": "rare",
+      "order": 20,
+      "location": "上层前段，孵化间后方房间",
+      "note": "稀有精英，需检查刷新；不是下层首领。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10509",
+      "category": "dungeon"
+    },
+    "大酋长雷德·黑手": {
+      "name": "大酋长雷德·黑手",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "main",
+      "type": "trigger",
+      "order": 30,
+      "location": "黑手大厅竞技场",
+      "note": "完成竞技场多波事件及盖斯／雷德遭遇；不是随机首领事件。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10429",
+      "category": "dungeon"
+    },
+    "比斯巨兽": {
+      "name": "比斯巨兽",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "后段兽穴／熔炉洞室",
+      "note": "雷德竞技场之后的常规首领；同房间的瓦塔拉克是另一场需额外召唤的遭遇。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10430",
+      "category": "dungeon"
+    },
+    "瓦塔拉克公爵": {
+      "name": "瓦塔拉克公爵",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "optional",
+      "type": "summon",
+      "order": 45,
+      "location": "比斯巨兽房间",
+      "note": "T0.5 第 4 阶段：先处理比斯巨兽，由具备对应火盆与任务条件的队员召唤。击杀将军不会自动生成公爵。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/8995",
+      "category": "dungeon"
+    },
+    "达基萨斯将军": {
+      "name": "达基萨斯将军",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "main",
+      "type": "normal",
+      "order": 50,
+      "location": "最终龙人大殿",
+      "note": "黑上最终首领；不是黑下尾王。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10363",
+      "category": "dungeon"
+    },
+    "欧莫克大王": {
+      "name": "欧莫克大王",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "前段尖石食人魔区",
+      "note": "从黑石塔共用入口走向下的路线；如要召唤乌洛克，保留欧莫克的头颅。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9196",
+      "category": "dungeon"
+    },
+    "尖石首席法师": {
+      "name": "尖石首席法师",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "rare",
+      "order": 12,
+      "location": "欧莫克附近的尖石食人魔区域",
+      "note": "稀有精英，需要检查支线刷新。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9217",
+      "category": "dungeon"
+    },
+    "指挥官沃恩": {
+      "name": "指挥官沃恩",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "normal",
+      "order": 20,
+      "location": "巨魔区",
+      "note": "黑下巨魔聚落的普通首领，部分速刷路线会绕过；不是黑上的雷德。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9237",
+      "category": "dungeon"
+    },
+    "乌洛克": {
+      "name": "乌洛克",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "summon",
+      "order": 30,
+      "location": "乌洛克贡品堆",
+      "note": "携带欧莫克的头颅与尖锐长矛，在贡品堆触发并完成食人魔波次。NPC 虽标为稀有精英，实际需要材料召唤，不靠等待随机刷新。",
+      "url": "https://db.icy-veins.com/wow-forever/items/12534",
+      "category": "dungeon"
+    },
+    "烟网蛛后": {
+      "name": "烟网蛛后",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "蜘蛛区／蛛网隧道",
+      "note": "沿黑下深入蜘蛛区击杀烟网蛛后；野性之心长靴的底装来源。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10596",
+      "category": "dungeon"
+    },
+    "军需官兹格雷斯": {
+      "name": "军需官兹格雷斯",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "normal",
+      "order": 50,
+      "location": "血斧兽人区的军需官支路",
+      "note": "普通首领，需转入军需官房间；速刷尾王队可能跳过。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9736",
+      "category": "dungeon"
+    },
+    "奴役者基兹鲁尔": {
+      "name": "奴役者基兹鲁尔",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "main",
+      "type": "trigger",
+      "order": 60,
+      "location": "座狼区／哈雷肯房间与相邻通道",
+      "note": "先杀哈雷肯，再处理随后出现的基兹鲁尔。肩甲由后者掉落；不是随机稀有。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/10268",
+      "category": "dungeon"
+    },
+    "维姆萨拉克": {
+      "name": "维姆萨拉克",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "main",
+      "type": "normal",
+      "order": 70,
+      "location": "黑下最终房间",
+      "note": "沿下层路线推进到尾王；不要走上层钥匙门。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/9568",
+      "category": "dungeon"
+    },
+    "基尔图诺斯": {
+      "name": "基尔图诺斯",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "summon",
+      "order": 10,
+      "location": "入口大厅旁露台",
+      "note": "用无辜者之血在露台召唤；普通清本不会直接开战。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "詹迪斯·巴罗夫": {
+      "name": "詹迪斯·巴罗夫",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "normal",
+      "order": 20,
+      "location": "前半段地下室支路",
+      "note": "可选支线首领，不是使院长出现的六位教师之一。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "维克图斯": {
+      "name": "维克图斯",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "trigger",
+      "order": 30,
+      "location": "观察室，与马杜克及学员同区",
+      "note": "平时中立；《黎明先锋》的道具可触发敌对。不是使用火盆才生成的召唤首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "讲师玛丽希亚": {
+      "name": "讲师玛丽希亚",
+      "destination": "通灵学院",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "院长书房周围的六间教室之一",
+      "note": "院长前置六位教师之一；六间教室可自行安排击杀顺序。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "拉文尼亚": {
+      "name": "拉文尼亚",
+      "destination": "通灵学院",
+      "route": "main",
+      "type": "normal",
+      "order": 41,
+      "location": "院长书房周围的六间教室之一",
+      "note": "院长前置六位教师之一；也有野性之心腰带掉落记录。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "黑暗院长加丁": {
+      "name": "黑暗院长加丁",
+      "destination": "通灵学院",
+      "route": "main",
+      "type": "trigger",
+      "order": 50,
+      "location": "院长书房／最终事件",
+      "note": "先杀末段六间教室的教师后出现院长；属于常规尾王条件，不是随机稀有。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "普希林": {
+      "name": "普希林",
+      "destination": "厄运之槌 · 东区",
+      "route": "optional",
+      "type": "trigger",
+      "order": 10,
+      "location": "入口附近至追逐支线终点",
+      "note": "多次对话并追逐至终点后战斗，可取得月牙钥匙；不是奥兹恩开门前置。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "海多斯博恩": {
+      "name": "海多斯博恩",
+      "destination": "厄运之槌 · 东区",
+      "route": "main",
+      "type": "normal",
+      "order": 20,
+      "location": "温室下层水池",
+      "note": "东区常规水元素首领，可单独刷取；不把它当作奥兹恩开门条件。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "奥兹恩": {
+      "name": "奥兹恩",
+      "destination": "厄运之槌 · 东区",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "下沉大厅／最终庭院",
+      "note": "杀瑟雷姆·刺蹄后与埃隆巴克对话，由树人开门进入尾王区。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "伊萨利恩": {
+      "name": "伊萨利恩",
+      "destination": "厄运之槌 · 东区",
+      "route": "optional",
+      "type": "summon",
+      "order": 45,
+      "location": "奥兹恩房间",
+      "note": "T0.5 第 4 阶段相关火盆召唤；需队内有人持对应任务召唤物或完成链后的永久火盆。普通清本不会自动出现。",
+      "url": "https://wowhandbook.com/zh/endgame/t05-upgrade/",
+      "category": "dungeon"
+    },
+    "蕾瑟塔蒂丝": {
+      "name": "蕾瑟塔蒂丝",
+      "destination": "厄运之槌 · 东区",
+      "route": "optional",
+      "type": "normal",
+      "order": 25,
+      "location": "扭木广场／温室区域",
+      "note": "部落任务《蕾瑟塔蒂丝的网》的击杀目标；护腕在交任务后领取。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "卡雷迪斯镇长": {
+      "name": "卡雷迪斯镇长",
+      "destination": "厄运之槌 · 西区",
+      "route": "optional",
+      "type": "normal",
+      "order": 10,
+      "location": "花园上方走道",
+      "note": "西区可选首领；不是解除伊莫塔尔力场或使王子敌对的条件。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "伊莫塔尔": {
+      "name": "伊莫塔尔",
+      "destination": "厄运之槌 · 西区",
+      "route": "main",
+      "type": "normal",
+      "order": 30,
+      "location": "恶魔监牢",
+      "note": "清五座水晶塔附近的守卫，关闭力场后战斗；击杀后王子转为敌对。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "托塞德林王子": {
+      "name": "托塞德林王子",
+      "destination": "厄运之槌 · 西区",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "辛德拉图书馆",
+      "note": "击杀伊莫塔尔后前往图书馆；西区最终首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "卫兵摩尔达": {
+      "name": "卫兵摩尔达",
+      "destination": "厄运之槌 · 北区",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "入口后第一个大厅，巡逻",
+      "note": "普通清怪路线可杀；完美贡品需绕开并保留。要刷其直接掉落，应提前与队伍说明。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "克罗卡斯": {
+      "name": "克罗卡斯",
+      "destination": "厄运之槌 · 北区",
+      "route": "main",
+      "type": "normal",
+      "order": 30,
+      "location": "国王之前的通道",
+      "note": "普通路线可击杀；贡品路线通常用食人魔装对话支开。并非国王身旁的观察者克鲁什。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "戈多克大王": {
+      "name": "戈多克大王",
+      "destination": "厄运之槌 · 北区",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "国王王座",
+      "note": "国王尸体掉落与贡品箱分开；普通路线与贡品路线均会击杀国王。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "贡品": {
+      "name": "戈多克贡品宝箱",
+      "destination": "厄运之槌 · 北区",
+      "route": "tribute",
+      "type": "chest",
+      "order": 50,
+      "location": "击杀国王后的贡品奖励",
+      "note": "事先约好贡品路线，保留卫兵及其他可保留首领，只杀国王并保留观察者克鲁什，再与米兹勒交互领取。击杀摩尔达、克罗卡斯等会影响贡品，不能同时承诺完美贡品与全清首领掉落。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "审讯官格斯塔恩": {
+      "name": "审讯官格斯塔恩",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 10,
+      "location": "入口监狱区",
+      "note": "监狱钥匙和救援任务相关支线；皇帝速刷队不一定击杀。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "洛考尔": {
+      "name": "洛考尔",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 12,
+      "location": "入口禁闭室／监狱区域巡逻",
+      "note": "可选巡逻首领，当前数据库为普通精英，不标成随机稀有；不承诺每个重置都在固定点。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "秩序竞技场": {
+      "name": "秩序竞技场 · 破坏者奥科索尔",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "random",
+      "order": 20,
+      "location": "秩序竞技场",
+      "note": "触发竞技场事件后随机出现一位首领。奥科索尔腰带需要遇到破坏者奥科索尔；不是每趟都有。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "维雷克": {
+      "name": "维雷克",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 30,
+      "location": "黑色宝库（银行）",
+      "note": "与典狱官同组的猎犬；自身掉落和银行宝箱分开。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "典狱官斯迪尔基斯": {
+      "name": "典狱官斯迪尔基斯",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 31,
+      "location": "黑色宝库（银行）",
+      "note": "银行支线首领，与维雷克同场；并非打开宝箱即可领取其个人掉落。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "银行": {
+      "name": "黑色宝库 · 秘密保险箱",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "chest",
+      "order": 32,
+      "location": "黑色宝库的事件奖励箱",
+      "note": "岩浆指环来自银行事件末尾的秘密保险箱（Secret Safe），不是普通遗物宝箱。准备遗物宝箱钥匙并完成开箱与守卫事件后领取；具体操作可查看来源。",
+      "url": "https://db.icy-veins.com/wow-forever/objects/161495",
+      "category": "dungeon"
+    },
+    "弗诺斯·达克维尔": {
+      "name": "弗诺斯·达克维尔",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 40,
+      "location": "工匠大厅巡逻",
+      "note": "暗炉钥匙任务支线，掉落铁胆之锤；是普通首领，不是随机稀有。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "安格弗将军": {
+      "name": "安格弗将军",
+      "destination": "黑石深渊",
+      "route": "main",
+      "type": "normal",
+      "order": 50,
+      "location": "暗炉城兵营",
+      "note": "常规上层兵营路线首领，部落任务目标；捷径与速刷路线是否击杀可不同。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "傀儡统帅阿格曼奇": {
+      "name": "傀儡统帅阿格曼奇",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 60,
+      "location": "傀儡工坊",
+      "note": "工坊内可选首领，常规全清可打；不是所有皇帝路线都需要击杀。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "弗莱拉斯大使": {
+      "name": "弗莱拉斯大使",
+      "destination": "黑石深渊",
+      "route": "main",
+      "type": "normal",
+      "order": 70,
+      "location": "黑铁酒吧之后、黑铁七贤之前的火盆房",
+      "note": "通往皇帝的后半程首领；不是入口竞技场或监狱路线。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "黑铁七贤": {
+      "name": "黑铁七贤／七贤之箱",
+      "destination": "黑石深渊",
+      "route": "main",
+      "type": "chest",
+      "order": 80,
+      "location": "召唤者之墓／七贤陵墓",
+      "note": "与杜姆雷尔对话开始七连战，完成后开启七贤之箱，再继续深入；箱内奖励不是银行宝箱掉落。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "达格兰·索瑞森大帝": {
+      "name": "达格兰·索瑞森大帝",
+      "destination": "黑石深渊",
+      "route": "main",
+      "type": "normal",
+      "order": 90,
+      "location": "帝王之座",
+      "note": "经后半程讲学厅、玛格姆斯到王座。若同时做救公主任务，需保留公主；帝王和公主各有独立掉落。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "铁炉堡公主茉艾拉·铜须": {
+      "name": "铁炉堡公主茉艾拉·铜须",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "normal",
+      "order": 91,
+      "location": "帝王之座，与皇帝同场",
+      "note": "刷公主的直接掉落需击杀她；与同趟保留公主完成救援任务冲突。组队前明确本趟目标。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "祖拉莱": {
+      "name": "祖拉莱",
+      "destination": "沉没之城",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "水下洞穴入口后的首段隧道",
+      "note": "从荆棘谷西北海岸潜入，沿入口隧道斜坡上行遇到的常规首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/drowned-city/",
+      "category": "dungeon"
+    },
+    "清道夫卡特琳娜": {
+      "name": "清道夫卡特琳娜",
+      "destination": "奥卡兹监狱",
+      "route": "main",
+      "type": "normal",
+      "order": 20,
+      "location": "右侧最高警戒牢区",
+      "note": "先走左侧牢区击杀督工雷克斯取得钥匙圈，再开启右侧牢区前往首领房间。",
+      "url": "https://wowhandbook.com/zones/dungeons/alcaz-prison/",
+      "category": "dungeon"
+    },
+    "毒脊": {
+      "name": "毒脊",
+      "destination": "塑造者之台",
+      "route": "optional",
+      "type": "normal",
+      "order": 20,
+      "location": "南部焦油池、无色水晶附近",
+      "note": "可选首领，需专门绕行；不是解锁最终首领娜娜娅的必要条件，也不是稀有。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "雷蹄": {
+      "name": "雷蹄",
+      "destination": "塑造者之台",
+      "route": "optional",
+      "type": "normal",
+      "order": 30,
+      "location": "东部恐龙区域",
+      "note": "沿外围路线寻找的可选首领，不必先完成四色水晶首领；不是稀有。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "狱牢头鬼": {
+      "name": "狱牢头鬼",
+      "destination": "黑喉要塞",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "地表林地西侧山路",
+      "note": "常规地表分支首领；地表首领可调整顺序，别把它当作尾王前必杀门禁。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackmaw-hold/",
+      "category": "dungeon"
+    },
+    "不屈的白骨之吻": {
+      "name": "不屈的白骨之吻",
+      "destination": "黑喉要塞",
+      "route": "main",
+      "type": "normal",
+      "order": 20,
+      "location": "地表东南仪式营地",
+      "note": "常规地表分支；先清四名雷加什仪祭师，再处理巡逻的首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackmaw-hold/",
+      "category": "dungeon"
+    },
+    "长者萨满血鬃": {
+      "name": "长者萨满血鬃",
+      "destination": "黑喉要塞",
+      "route": "main",
+      "type": "normal",
+      "order": 40,
+      "location": "地下萨满大厅",
+      "note": "从地表跨过东侧吊桥进入地下，沿主隧道靠右下行；地下主线首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackmaw-hold/",
+      "category": "dungeon"
+    },
+    "黑喉巨兽": {
+      "name": "黑喉巨兽",
+      "destination": "黑喉要塞",
+      "route": "main",
+      "type": "normal",
+      "order": 50,
+      "location": "地下巨兽巢穴",
+      "note": "从萨满大厅向北离开，再沿右侧下坡进入巢穴；位于血鬃之后、最终首领之前。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackmaw-hold/",
+      "category": "dungeon"
+    },
+    "塑造者之台小怪": {
+      "name": "塑造者之台小怪",
+      "destination": "塑造者之台",
+      "route": "optional",
+      "type": "trash",
+      "order": 1,
+      "location": "迅猛龙与焦油行者等区域小怪",
+      "note": "恐龙皮腰带来自区域小怪，不是固定 Boss 专属；装备后绑定，可在拍卖行买未绑定件。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "火眼莫德雷斯": {
+      "name": "火眼莫德雷斯",
+      "destination": "剃刀高地",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "白骨之堆区域",
+      "note": "副本常规首领；按物品来源核对莫德雷斯之眼。",
+      "url": "https://wowhandbook.com/zones/dungeons/razorfen-downs/",
+      "category": "dungeon"
+    },
+    "灰尘怨灵": {
+      "name": "灰尘怨灵",
+      "destination": "祖尔法拉克",
+      "route": "optional",
+      "type": "rare",
+      "order": 10,
+      "location": "祖尔法拉克副本内",
+      "note": "稀有首领，不保证每趟出现；与常规首领分开检查。",
+      "url": "https://wowhandbook.com/zones/dungeons/zulfarrak/",
+      "category": "dungeon"
+    },
+    "瑟莱德丝公主": {
+      "name": "瑟莱德丝公主",
+      "destination": "玛拉顿 · 公主区",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "地歌瀑布最终区域",
+      "note": "玛拉顿公主路线尾王；不是黑石深渊的公主茉艾拉。",
+      "url": "https://wowhandbook.com/zones/dungeons/maraudon/",
+      "category": "dungeon"
+    },
+    "群体打击者9-60": {
+      "name": "群体打击者9-60",
+      "destination": "诺莫瑞根",
+      "route": "optional",
+      "type": "normal",
+      "order": 10,
+      "location": "车间支路",
+      "note": "可单独刷取的普通首领；不是最终首领麦克尼尔·瑟玛普拉格。",
+      "url": "https://wowhandbook.com/zones/dungeons/gnomeregan/",
+      "category": "dungeon"
+    },
+    "阳台小首领": {
+      "name": "阳台小首领",
+      "destination": "阿塔哈卡神庙",
+      "route": "main",
+      "type": "normal",
+      "order": 10,
+      "location": "上层环形阳台六名巨魔首领",
+      "note": "阿塔莱肩甲来自阳台巨魔小首领候选池，含随机后缀；不能指定每趟必掉同一种属性。",
+      "url": "https://wowhandbook.com/zones/dungeons/temple-of-atalhakkar/",
+      "category": "dungeon"
+    },
+    "哈卡的化身": {
+      "name": "哈卡的化身",
+      "destination": "阿塔哈卡神庙",
+      "route": "optional",
+      "type": "summon",
+      "order": 10,
+      "location": "哈卡祭坛",
+      "note": "需要哈卡之卵相关任务道具触发仪式，处理事件并熄灭火盆后战斗；普通直通尾王队可能不做。",
+      "url": "https://wowhandbook.com/zones/dungeons/temple-of-atalhakkar/",
+      "category": "dungeon"
+    },
+    "斯卡德诺克斯王子": {
+      "name": "斯卡德诺克斯王子",
+      "destination": "希利苏斯 · 风石召唤",
+      "route": "optional",
+      "type": "summon",
+      "order": 10,
+      "location": "暮光营地高阶风石",
+      "note": "野外高阶风石召唤首领，不是副本。需准备相应暮光身份装备与召唤条件；具体元素领主与定向召唤请查来源。",
+      "url": "https://wowhandbook.com/zh/zones/kalimdor/silithus/",
+      "category": "other"
+    },
+    "斯古恩男爵": {
+      "name": "斯古恩男爵",
+      "destination": "希利苏斯 · 风石召唤",
+      "route": "optional",
+      "type": "summon",
+      "order": 10,
+      "location": "暮光营地高阶风石",
+      "note": "野外高阶风石召唤首领，不是副本。需准备相应暮光身份装备与召唤条件；具体元素领主与定向召唤请查来源。",
+      "url": "https://wowhandbook.com/zh/zones/kalimdor/silithus/",
+      "category": "other"
+    },
+    "大元帅维拉希斯": {
+      "name": "大元帅维拉希斯",
+      "destination": "希利苏斯 · 风石召唤",
+      "route": "optional",
+      "type": "summon",
+      "order": 10,
+      "location": "暮光营地高阶风石",
+      "note": "野外高阶风石召唤首领，不是副本。需准备相应暮光身份装备与召唤条件；具体元素领主与定向召唤请查来源。",
+      "url": "https://wowhandbook.com/zh/zones/kalimdor/silithus/",
+      "category": "other"
+    },
+    "斯坦索姆小怪": {
+      "name": "斯坦索姆小怪",
+      "destination": "斯坦索姆 · 公共街区／两翼",
+      "route": "optional",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪",
+      "note": "包括女妖及血色小怪等记录；不是某一个固定 Boss 专属。",
+      "url": "https://db.icy-veins.com/wow-forever/items/16714",
+      "category": "dungeon"
+    },
+    "通灵学院小怪": {
+      "name": "通灵学院小怪",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪",
+      "note": "包括学院染病食尸鬼等；底装为装备后绑定，可在拍卖行买未绑定件。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "黑下小怪": {
+      "name": "黑下小怪",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪",
+      "note": "部分兽人小怪有野性之心腰带记录，可直接在拍卖行买未绑定件。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-spire/",
+      "category": "dungeon"
+    },
+    "伊兰尼库斯的阴影": {
+      "name": "伊兰尼库斯的阴影",
+      "destination": "阿塔哈卡神庙",
+      "route": "main",
+      "type": "normal",
+      "order": 50,
+      "location": "上层巨龙区域／最终房间",
+      "note": "神庙最终龙类首领；与哈卡任务召唤事件分开。",
+      "url": "https://wowhandbook.com/zones/dungeons/temple-of-atalhakkar/",
+      "category": "dungeon"
+    },
+    "档案管理员加尔福特": {
+      "name": "档案管理员加尔福特",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "main",
+      "type": "normal",
+      "order": 15,
+      "location": "血色堡垒档案室",
+      "note": "血色区主线路线首领；不是亡灵区。",
+      "url": "https://wowhandbook.com/zones/dungeons/stratholme/",
+      "category": "dungeon"
+    },
+    "古拉鲁克": {
+      "name": "古拉鲁克",
+      "destination": "黑石塔 · 上层（黑上）",
+      "route": "optional",
+      "type": "normal",
+      "order": 25,
+      "location": "锻造区／黑手大厅前支路",
+      "note": "黑上铸甲师支线，速通队可能跳过；非稀有。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-spire/",
+      "category": "dungeon"
+    },
+    "特迪斯·扭木": {
+      "name": "特迪斯·扭木",
+      "destination": "厄运之槌 · 西区",
+      "route": "optional",
+      "type": "normal",
+      "order": 15,
+      "location": "庭院",
+      "note": "西区庭院树人首领，非稀有；刷此掉落应约定庭院路线。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "伊琳娜·暗木": {
+      "name": "伊琳娜·暗木",
+      "destination": "厄运之槌 · 西区",
+      "route": "optional",
+      "type": "normal",
+      "order": 20,
+      "location": "上层走廊",
+      "note": "西区上层走廊女猎手，非稀有；不是东区的蕾瑟塔蒂丝。",
+      "url": "https://wowhandbook.com/zones/dungeons/dire-maul/",
+      "category": "dungeon"
+    },
+    "无敌的潘佐尔": {
+      "name": "无敌的潘佐尔",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "rare",
+      "order": 55,
+      "location": "制造厂／傀儡工厂附近",
+      "note": "稀有傀儡首领，不保证每次副本刷新。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "莫尔·灰蹄": {
+      "name": "莫尔·灰蹄",
+      "destination": "黑石塔 · 下层（黑下）",
+      "route": "optional",
+      "type": "summon",
+      "order": 25,
+      "location": "指挥官沃恩房间",
+      "note": "T0.5第4阶段相关火盆召唤，需队内有人满足召唤条件；非自然刷新首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-spire/",
+      "category": "dungeon"
+    },
+    "狂热的玛洛尔": {
+      "name": "狂热的玛洛尔",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "main",
+      "type": "normal",
+      "order": 5,
+      "location": "血色堡垒保险箱大厅",
+      "note": "普通血色首领；不是公共街区的稀有弗雷斯特恩。",
+      "url": "https://wowhandbook.com/zones/dungeons/stratholme/",
+      "category": "dungeon"
+    },
+    "红衣铸锤师": {
+      "name": "红衣铸锤师",
+      "destination": "斯坦索姆 · 血色区",
+      "route": "optional",
+      "type": "trigger",
+      "order": 7,
+      "location": "血色堡垒熔炉旁",
+      "note": "拾取熔炉旁锻造图纸触发；不是每次主线自动击杀的首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/stratholme/",
+      "category": "dungeon"
+    },
+    "娜娜亚": {
+      "name": "娜娜亚",
+      "destination": "塑造者之台",
+      "route": "main",
+      "type": "trigger",
+      "order": 60,
+      "location": "中央同化之柱",
+      "note": "先用四色水晶各15枚激活对应面板并击败四名元素首领，再开启中央面板；最终主线首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "学徒戈泰克": {
+      "name": "学徒戈泰克",
+      "destination": "黑喉要塞",
+      "route": "optional",
+      "type": "rare",
+      "order": 25,
+      "location": "副本内稀有刷新点，精确点位待核",
+      "note": "Gortek the Apprentice（269111），稀有支线，非必刷。公开攻略未明确精确坐标，不指定固定房间。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/269111",
+      "category": "dungeon"
+    },
+    "莫普斯": {
+      "name": "莫普斯",
+      "destination": "黑喉要塞",
+      "route": "optional",
+      "type": "rare",
+      "order": 26,
+      "location": "副本内，精确刷新位置待核",
+      "note": "Mopes（247412），当前NPC库确认为稀有精英；精确点位待核，不保证每趟刷新。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/247412",
+      "category": "dungeon"
+    },
+    "霍尔雷·黑须": {
+      "name": "霍尔雷·黑须",
+      "destination": "黑石深渊",
+      "route": "optional",
+      "type": "trigger",
+      "order": 65,
+      "location": "黑铁酒吧",
+      "note": "破坏酒桶触发霍尔雷与随从；普通直通路线可跳过。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackrock-depths/",
+      "category": "dungeon"
+    },
+    "泽雷利斯": {
+      "name": "泽雷利斯",
+      "destination": "祖尔法拉克",
+      "route": "optional",
+      "type": "rare",
+      "order": 20,
+      "location": "副本内部巡逻",
+      "note": "稀有精英，不是常规必刷首领。",
+      "url": "https://wowhandbook.com/zones/dungeons/zulfarrak/",
+      "category": "dungeon"
+    },
+    "莱斯·霜语": {
+      "name": "莱斯·霜语",
+      "destination": "通灵学院",
+      "route": "optional",
+      "type": "normal",
+      "order": 35,
+      "location": "巫妖房间",
+      "note": "可选支线首领，不是院长前置六教师之一。",
+      "url": "https://wowhandbook.com/zones/dungeons/scholomance/",
+      "category": "dungeon"
+    },
+    "霹雳": {
+      "name": "霹雳",
+      "destination": "塑造者之台",
+      "route": "main",
+      "type": "summon",
+      "order": 50,
+      "location": "焦油池旁黄色面板",
+      "note": "Bolt（262081）；15枚黄色能量水晶激活，属于开尾王需要的四元素之一。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "翠鳞（Vitrix）": {
+      "name": "翠鳞（Vitrix）",
+      "destination": "塑造者之台",
+      "route": "main",
+      "type": "summon",
+      "order": 40,
+      "location": "北部山门洞穴／愈合前厅绿色面板",
+      "note": "Vitrix（272561）；15枚绿色能量水晶激活，属于开尾王需要的四元素之一。世界书称翠鳞，按NPC ID核对。",
+      "url": "https://wowhandbook.com/zones/dungeons/shapers-terrace/",
+      "category": "dungeon"
+    },
+    "不羁之魂": {
+      "name": "不羁之魂",
+      "destination": "黑喉要塞",
+      "route": "optional",
+      "type": "trigger",
+      "order": 30,
+      "location": "过吊桥后的南侧仪式支路",
+      "note": "Unbound Spirit（247231），与长者对话开启仪式并处理三座图腾；非随机稀有，主线可跳过。",
+      "url": "https://wowhandbook.com/zones/dungeons/blackmaw-hold/",
+      "category": "dungeon"
+    },
+    "奥卡兹监狱小怪": {
+      "name": "奥卡兹监狱小怪",
+      "destination": "奥卡兹监狱",
+      "route": "optional",
+      "type": "trash",
+      "order": 0,
+      "location": "监狱内区域小怪",
+      "note": "迪菲亚执行者部件为区域掉落，不是某一个Boss专属；装备后绑定可买未绑定件。",
+      "url": "https://wowhandbook.com/zones/dungeons/alcaz-prison/",
+      "category": "dungeon"
+    },
+    "血色高阶牧师": {
+      "name": "血色高阶牧师",
+      "destination": "西瘟疫之地 · 壁炉谷",
+      "route": "optional",
+      "type": "rare",
+      "order": 10,
+      "location": "壁炉谷，约53.6—55.0、23.3—26.6区域",
+      "note": "Scarlet High Clerist（1839），63级野外稀有精英，不是通灵或斯坦副本Boss；不保证固定刷新时间。",
+      "url": "https://db.icy-veins.com/wow-forever/npcs/1839",
+      "category": "other"
+    }
+  },
+  "items": {
+    "22334": {
+      "encounters": [
+        "贾林／索托斯"
+      ]
+    },
+    "22339": {
+      "encounters": [
+        "瓦塔拉克公爵"
+      ]
+    },
+    "11923": {
+      "encounters": [
+        "黑铁七贤"
+      ]
+    },
+    "287040": {
+      "encounters": [
+        "塑造者之台小怪"
+      ]
+    },
+    "13965": {
+      "quest": {
+        "id": "4974",
+        "name": "为部落而战！",
+        "zone": "奥格瑞玛／黑石塔上层",
+        "chain": "部落黑石塔任务链：接取「为部落而战！」，击杀黑上雷德取得头颅，返回萨尔处交任务。黑手饰物、比斯巨兽之眼、暴君印记为同次任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4974",
+        "encounters": [
+          "大酋长雷德·黑手"
+        ]
+      }
+    },
+    "13968": {
+      "quest": {
+        "id": "4974",
+        "name": "为部落而战！",
+        "zone": "奥格瑞玛／黑石塔上层",
+        "chain": "部落黑石塔任务链：接取「为部落而战！」，击杀黑上雷德取得头颅，返回萨尔处交任务。黑手饰物、比斯巨兽之眼、暴君印记为同次任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4974",
+        "encounters": [
+          "大酋长雷德·黑手"
+        ]
+      }
+    },
+    "13966": {
+      "quest": {
+        "id": "4974",
+        "name": "为部落而战！",
+        "zone": "奥格瑞玛／黑石塔上层",
+        "chain": "部落黑石塔任务链：接取「为部落而战！」，击杀黑上雷德取得头颅，返回萨尔处交任务。黑手饰物、比斯巨兽之眼、暴君印记为同次任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4974",
+        "encounters": [
+          "大酋长雷德·黑手"
+        ]
+      }
+    },
+    "18022": {
+      "quest": {
+        "id": "6163",
+        "name": "吞咽者拉姆斯登",
+        "zone": "东瘟疫之地／斯坦索姆亡灵区",
+        "chain": "纳萨诺斯·凋零者：游侠之王的命令（6133）→ 肥大的食腐虫（6136）→ 吞咽者拉姆斯登（6163）。击杀 DK 区拉姆斯登取任务头颅，回纳萨诺斯领取戒指；不是 Boss 直接掉落。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/6163",
+        "encounters": [
+          "吞咽者拉姆斯登"
+        ]
+      }
+    },
+    "12544": {
+      "quest": {
+        "id": "4004",
+        "name": "拯救公主？",
+        "zone": "奥格瑞玛／黑石深渊",
+        "chain": "完成部落救公主前序，在皇帝战保留公主并与她对话，最后向奥格瑞玛萨尔交任务。萨尔的决心与奥格瑞玛之眼二选一；不能同趟杀公主刷她的装备。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4004",
+        "encounters": [
+          "达格兰·索瑞森大帝"
+        ]
+      }
+    },
+    "12545": {
+      "quest": {
+        "id": "4004",
+        "name": "拯救公主？",
+        "zone": "奥格瑞玛／黑石深渊",
+        "chain": "完成部落救公主前序，在皇帝战保留公主并与她对话，最后向奥格瑞玛萨尔交任务。萨尔的决心与奥格瑞玛之眼二选一；不能同趟杀公主刷她的装备。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4004",
+        "encounters": [
+          "达格兰·索瑞森大帝"
+        ]
+      }
+    },
+    "15805": {
+      "quest": {
+        "id": "5384",
+        "name": "传令官基尔图诺斯",
+        "zone": "西瘟疫之地／通灵学院",
+        "chain": "通灵学院入口外艾瓦·萨克霍夫的任务链，完成前序后接「传令官基尔图诺斯」，召唤并击杀后交任务任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/5384",
+        "encounters": [
+          "基尔图诺斯"
+        ]
+      }
+    },
+    "270124": {
+      "quest": {
+        "id": "7489",
+        "name": "蕾瑟塔蒂丝的网",
+        "zone": "菲拉斯／厄运之槌东区",
+        "chain": "部落菲拉斯莫沙彻营地塔罗·刺蹄：去厄运东击杀蕾瑟塔蒂丝取网，再回来领取任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7489",
+        "encounters": [
+          "蕾瑟塔蒂丝"
+        ]
+      }
+    },
+    "18420": {
+      "quest": {
+        "id": "7462",
+        "name": "辛德拉的宝藏",
+        "zone": "厄运之槌西区",
+        "chain": "辛德拉图书馆任务链，完成伊莫塔尔与王子的相关步骤后交付「辛德拉的宝藏」（7462／7877）领取任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7462",
+        "encounters": [
+          "托塞德林王子"
+        ]
+      }
+    },
+    "18470": {
+      "quest": {
+        "id": "翡翠梦境……",
+        "name": "翡翠梦境……",
+        "zone": "厄运之槌 · 职业书任务",
+        "chain": "取得德鲁伊职业书《翡翠梦境……》，前往辛德拉图书馆交付同名任务领取职业饰品；书籍可交易，成品不能按 Boss 掉落刷。",
+        "url": "https://wowhandbook.com/zh/zones/dungeons/dire-maul/#quest-7506",
+        "encounters": []
+      }
+    },
+    "22150": {
+      "quest": {
+        "id": "法尔林的复仇",
+        "name": "法尔林的复仇",
+        "zone": "厄运之槌 · 图书馆",
+        "chain": "法尔林·树影的 T0.5 链中间任务，收集厄运／黑石塔食人魔战珠后交付；珠串为任务奖励。",
+        "url": "https://wowhandbook.com/zh/zones/dungeons/dire-maul/#quest-8949",
+        "encounters": []
+      }
+    },
+    "22272": {
+      "quest": {
+        "id": "更好的材料",
+        "name": "更好的材料",
+        "zone": "德鲁伊职业任务／阿塔哈卡神庙",
+        "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
+        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
+        "encounters": []
+      }
+    },
+    "22274": {
+      "quest": {
+        "id": "更好的材料",
+        "name": "更好的材料",
+        "zone": "德鲁伊职业任务／阿塔哈卡神庙",
+        "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
+        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
+        "encounters": []
+      }
+    },
+    "22458": {
+      "quest": {
+        "id": "更好的材料",
+        "name": "更好的材料",
+        "zone": "德鲁伊职业任务／阿塔哈卡神庙",
+        "chain": "德鲁伊 50 级职业任务链最终奖励：完成「更好的材料」收集神庙腐烂藤蔓后交付；森林的拥抱、斑白毛皮、月影手杖为任选奖励。",
+        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
+        "encounters": []
+      }
+    },
+    "263411": {
+      "quest": {
+        "id": "水栖形态",
+        "name": "水栖形态",
+        "zone": "德鲁伊职业任务",
+        "chain": "完成部落德鲁伊「水栖形态」职业任务领取。具体前序及任务目标可打开任务依据查询。",
+        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
+        "encounters": []
+      }
+    },
+    "11904": {
+      "quest": {
+        "id": "结伴而行",
+        "name": "结伴而行",
+        "zone": "安戈洛环形山",
+        "chain": "林克相关任务链的后段「结伴而行」奖励；按任务名查前序，装备不由亚奎门塔斯直接掉落。",
+        "url": "https://wowhandbook.com/zh/zones/kalimdor/ungoro-crater/",
+        "encounters": []
+      }
+    },
+    "15411": {
+      "quest": {
+        "id": "在梦中",
+        "name": "在梦中",
+        "zone": "东／西瘟疫之地",
+        "chain": "提里奥·弗丁任务链最终段「在梦中」；完成前序及壁炉谷护送后选择奖励。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/western-plaguelands/",
+        "encounters": []
+      }
+    },
+    "16058": {
+      "quest": {
+        "id": "在梦中",
+        "name": "在梦中",
+        "zone": "东／西瘟疫之地",
+        "chain": "提里奥·弗丁任务链最终段「在梦中」；完成前序及壁炉谷护送后选择奖励。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/western-plaguelands/",
+        "encounters": []
+      }
+    },
+    "15855": {
+      "quest": {
+        "id": "隐藏的宝藏",
+        "name": "隐藏的宝藏",
+        "zone": "东瘟疫之地",
+        "chain": "达隆郡帕米拉相关任务链的最终奖励「隐藏的宝藏」；按任务名查询前序。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/eastern-plaguelands/",
+        "encounters": []
+      }
+    },
+    "17759": {
+      "quest": {
+        "id": "啊，安多哈尔！",
+        "name": "啊，安多哈尔！",
+        "zone": "西瘟疫之地",
+        "chain": "部落西瘟疫之地任务「啊，安多哈尔！」，完成任务指定目标后交付领取；可按任务名查询完整要求。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/western-plaguelands/",
+        "encounters": []
+      }
+    },
+    "17909": {
+      "quest": {
+        "id": "命令之眼",
+        "name": "命令之眼",
+        "zone": "奥特兰克山谷 · 霜狼氏族",
+        "chain": "霜狼氏族崇拜后完成勋章升级任务「命令之眼」，领取 6 级霜狼勋章；传送仅可在奥特兰克山谷使用。",
+        "url": "https://wowhandbook.com/zh/bis/druid/feral-bear/",
+        "encounters": []
+      }
+    },
+    "19024": {
+      "quest": {
+        "id": "竞技场大师",
+        "name": "竞技场大师",
+        "zone": "荆棘谷 · 古拉巴什竞技场",
+        "chain": "通过竞技场宝箱收集 12 枚竞技场高手饰物，完成「竞技场大师」任务兑换。竞技场宝箱争夺会涉及 PVP。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/stranglethorn-vale/",
+        "encounters": []
+      }
+    },
+    "19120": {
+      "quest": {
+        "id": "职位空缺：恶齿村卫兵队长",
+        "name": "职位空缺：恶齿村卫兵队长",
+        "zone": "辛特兰 · 恶齿村",
+        "chain": "部落恶齿村任务「职位空缺：恶齿村卫兵队长」奖励；任务名可直接用于查询目标和前置。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/the-hinterlands/",
+        "encounters": []
+      }
+    },
+    "19159": {
+      "quest": {
+        "id": "通缉：邪恶祭司海克斯和她的爪牙",
+        "name": "通缉：邪恶祭司海克斯和她的爪牙",
+        "zone": "辛特兰 · 辛萨罗",
+        "chain": "部落通缉任务，击杀邪恶祭司海克斯并完成任务目标后交付。",
+        "url": "https://wowhandbook.com/zh/zones/eastern-kingdoms/the-hinterlands/",
+        "encounters": []
+      }
+    },
+    "260216": {
+      "quest": {
+        "id": "92065",
+        "name": "光复黑喉",
+        "zone": "黑喉要塞 · 副本任务",
+        "chain": "接取并完成「光复黑喉」（92065），任务奖励中任选一枚戒指；具体目标打开任务依据查询。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/92065",
+        "encounters": []
+      }
+    },
+    "260219": {
+      "quest": {
+        "id": "92065",
+        "name": "光复黑喉",
+        "zone": "黑喉要塞 · 副本任务",
+        "chain": "接取并完成「光复黑喉」（92065），任务奖励中任选一枚戒指；具体目标打开任务依据查询。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/92065",
+        "encounters": []
+      }
+    },
+    "279910": {
+      "quest": {
+        "id": "95926",
+        "name": "黑暗水晶",
+        "zone": "塑造者之台 · 部落副本任务",
+        "chain": "完成部落副本任务「黑暗水晶」（The Dark Crystal，95926）领取任选奖励；任务位置与目标见任务依据。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/95926",
+        "encounters": []
+      }
+    },
+    "19106": {
+      "quest": {
+        "id": "8272",
+        "name": "霜狼英雄",
+        "zone": "奥特兰克山谷 · 部落战场任务",
+        "chain": "部落「霜狼英雄」（8272），完成战场胜利相关要求后交任务选择奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/8272",
+        "encounters": []
+      }
+    },
+    "275736": {
+      "quest": {
+        "id": "93848",
+        "name": "大功告成",
+        "zone": "海加尔山 · 野外任务",
+        "chain": "完成「维罕之陨」后，返回凯萨拉斯处交付「大功告成」（93848），选择维罕的号角；不是海加尔峰团本掉落。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/93848",
+        "encounters": []
+      }
+    },
+    "260212": {
+      "quest": {
+        "id": "91611",
+        "name": "致命捕捞",
+        "zone": "艾萨拉 · 瓦罗莫克",
+        "chain": "部落任务91611，50级可接：在瓦罗莫克库尔（约21.9，52.1）处接交，猎杀南北海岸深水中的巨型鲨鱼，交巨型鲨鱼排 ×1后选择坏帽子。不是鲨鱼直接掉落成品，不能拍卖行买。前置链公开资料有跨阵营链接冲突，具体接取条件请以游戏内为准。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/91611",
+        "encounters": []
+      }
+    },
+    "10829": {
+      "encounters": [
+        "伊兰尼库斯的阴影"
+      ]
+    },
+    "13208": {
+      "encounters": [
+        "奴役者基兹鲁尔"
+      ]
+    },
+    "13937": {
+      "encounters": [
+        "黑暗院长加丁"
+      ]
+    },
+    "16692": {
+      "encounters": [
+        "档案管理员加尔福特"
+      ]
+    },
+    "16717": {
+      "encounters": [
+        "不可宽恕者"
+      ]
+    },
+    "16718": {
+      "encounters": [
+        "奴役者基兹鲁尔"
+      ]
+    },
+    "18048": {
+      "encounters": [
+        "古拉鲁克"
+      ]
+    },
+    "18309": {
+      "encounters": [
+        "奥兹恩"
+      ]
+    },
+    "18321": {
+      "encounters": [
+        "奥兹恩"
+      ]
+    },
+    "18350": {
+      "encounters": [
+        "卡雷迪斯镇长"
+      ]
+    },
+    "18353": {
+      "encounters": [
+        "特迪斯·扭木"
+      ]
+    },
+    "18386": {
+      "encounters": [
+        "伊琳娜·暗木"
+      ]
+    },
+    "18390": {
+      "encounters": [
+        "特迪斯·扭木"
+      ]
+    },
+    "18395": {
+      "encounters": [
+        "托塞德林王子"
+      ]
+    },
+    "18534": {
+      "encounters": [
+        "贡品"
+      ]
+    },
+    "18717": {
+      "encounters": [
+        "巴纳扎尔"
+      ]
+    },
+    "22245": {
+      "encounters": [
+        "无敌的潘佐尔"
+      ]
+    },
+    "22247": {
+      "encounters": [
+        "大酋长雷德·黑手"
+      ]
+    },
+    "22335": {
+      "encounters": [
+        "瓦塔拉克公爵"
+      ]
+    },
+    "22398": {
+      "encounters": [
+        "莫尔·灰蹄"
+      ]
+    },
+    "22405": {
+      "encounters": [
+        "炮手威利"
+      ]
+    },
+    "22406": {
+      "encounters": [
+        "炮手威利"
+      ]
+    },
+    "276397": {
+      "encounters": [
+        "狂热的玛洛尔"
+      ]
+    },
+    "276884": {
+      "encounters": [
+        "维雷克"
+      ]
+    },
+    "280023": {
+      "encounters": [
+        "娜娜亚"
+      ]
+    },
+    "280077": {
+      "encounters": [
+        "学徒戈泰克"
+      ]
+    },
+    "280082": {
+      "encounters": [
+        "莫普斯"
+      ]
+    },
+    "276404": {
+      "encounters": [
+        "红衣铸锤师"
+      ]
+    },
+    "11669": {
+      "encounters": [
+        "傀儡统帅阿格曼奇"
+      ]
+    },
+    "11735": {
+      "encounters": [
+        "霍尔雷·黑须"
+      ]
+    },
+    "11925": {
+      "encounters": [
+        "黑铁七贤"
+      ]
+    },
+    "12470": {
+      "encounters": [
+        "泽雷利斯"
+      ]
+    },
+    "13164": {
+      "encounters": [
+        "维姆萨拉克"
+      ]
+    },
+    "13373": {
+      "encounters": [
+        "吞咽者拉姆斯登"
+      ]
+    },
+    "13382": {
+      "encounters": [
+        "炮手威利"
+      ]
+    },
+    "13944": {
+      "encounters": [
+        "黑暗院长加丁"
+      ]
+    },
+    "14503": {
+      "encounters": [
+        "莱斯·霜语"
+      ]
+    },
+    "18370": {
+      "encounters": [
+        "伊莫塔尔"
+      ]
+    },
+    "18736": {
+      "encounters": [
+        "斯坦索姆小怪"
+      ]
+    },
+    "22269": {
+      "encounters": [
+        "达基萨斯将军"
+      ]
+    },
+    "22337": {
+      "encounters": [
+        "瓦塔拉克公爵"
+      ]
+    },
+    "280032": {
+      "encounters": [
+        "霹雳",
+        "翠鳞（Vitrix）"
+      ]
+    },
+    "280071": {
+      "encounters": [
+        "不羁之魂"
+      ]
+    },
+    "287019": {
+      "encounters": [
+        "奥卡兹监狱小怪"
+      ]
+    },
+    "287020": {
+      "encounters": [
+        "奥卡兹监狱小怪"
+      ]
+    },
+    "13958": {
+      "quest": {
+        "id": "4903",
+        "name": "高图斯的命令",
+        "zone": "荒芜之地／黑石塔下层",
+        "chain": "部落军官高图斯任务，击杀欧莫克大王、指挥官沃恩和维姆萨拉克，收集重要的黑石文件后交任务任选奖励。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4903",
+        "encounters": [
+          "欧莫克大王",
+          "指挥官沃恩",
+          "维姆萨拉克"
+        ]
+      }
+    },
+    "18491": {
+      "quest": {
+        "id": "7489",
+        "name": "蕾瑟塔蒂丝的网",
+        "zone": "菲拉斯／厄运之槌东区",
+        "chain": "部落莫沙彻营地塔罗·刺蹄任务；取得网后回交，和扭木护腕等同任务奖励互斥。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7489",
+        "encounters": [
+          "蕾瑟塔蒂丝"
+        ]
+      }
+    },
+    "270225": {
+      "quest": {
+        "id": "7862",
+        "name": "职位空缺：恶齿村卫兵队长",
+        "zone": "辛特兰 · 恶齿村",
+        "chain": "部落任务7862，完成击杀目标后向断齿族长交任务；与现有卫兵队长符文同任务相关。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7862",
+        "encounters": []
+      }
+    },
+    "275738": {
+      "quest": {
+        "id": "99670",
+        "name": "再访杰雷曼",
+        "zone": "海加尔山 · 宁静摇篮",
+        "chain": "任务99670，54级可接；按任务名查询前序，再访杰雷曼并交付。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/99670",
+        "encounters": []
+      }
+    },
+    "275740": {
+      "quest": {
+        "id": "93848",
+        "name": "大功告成",
+        "zone": "海加尔山",
+        "chain": "维罕之陨后向凯萨拉斯报告；与维罕的号角等同任务奖励互斥。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/93848",
+        "encounters": []
+      }
+    },
+    "19288": {
+      "quest": {
+        "id": "7907",
+        "name": "暗月野兽套牌",
+        "zone": "暗月马戏团 · 阶段兑换待确认",
+        "chain": "野兽A至8合成野兽套牌19228，再触发7907；当前阶段能否兑换未获开放确认，数据库链路不代表任务已启用。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7907",
+        "encounters": []
+      }
+    },
+    "19289": {
+      "quest": {
+        "id": "7929",
+        "name": "暗月元素套牌",
+        "zone": "暗月马戏团 · 阶段兑换待确认",
+        "chain": "元素A至8合成19267后触发7929；官方说明套牌阶段限制，未找到后续开放确认，不按当前已可兑换安排。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/7929",
+        "encounters": []
+      }
+    },
+    "10418": {
+      "quest": {
+        "id": "3321",
+        "name": "秘银会的认可",
+        "zone": "塔纳利斯 · 锻造秘银会",
+        "chain": "特伦顿·轻锤的秘银会任务链奖励；使用要求锻造225。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/3321",
+        "encounters": []
+      }
+    },
+    "10455": {
+      "quest": {
+        "id": "3373",
+        "name": "伊兰尼库斯精华",
+        "zone": "阿塔哈卡神庙",
+        "chain": "伊兰尼库斯的阴影掉任务物品10454，在房间精华之泉完成3373；后续3374会交走饰品。当前毒云半径待核。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/3373",
+        "encounters": [
+          "伊兰尼库斯的阴影"
+        ]
+      }
+    },
+    "11874": {
+      "quest": {
+        "id": "4261",
+        "name": "远古之灵",
+        "zone": "费伍德森林／灰谷",
+        "chain": "护送艾雷后向凯尼斯·静风交任务4261；阵营记录冲突，部落来源待核，不作为当前可得。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/4261",
+        "encounters": []
+      }
+    },
+    "13209": {
+      "quest": {
+        "id": "5213",
+        "name": "活跃的探子",
+        "zone": "东瘟疫之地／斯坦索姆亡灵区",
+        "chain": "血肉不会撒谎5212→活跃的探子5213；从DK区通灵塔取天灾资料回圣光之愿礼拜堂交贝蒂娜，和黎明符文二选一。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/5213",
+        "encounters": []
+      }
+    },
+    "260211": {
+      "quest": {
+        "id": "91611",
+        "name": "致命捕捞",
+        "zone": "艾萨拉 · 瓦罗莫克",
+        "chain": "50级可接，库尔约21.9，52.1；交巨型鲨鱼排后与坏帽子、一面更大的盾牌三选一。",
+        "url": "https://db.icy-veins.com/wow-forever/quests/91611",
+        "encounters": []
+      }
+    },
+    "284079": {
+      "encounters": [
+        "血色高阶牧师"
+      ]
+    }
+  },
+  "bases": {
+    "16714": [
+      "斯坦索姆小怪",
+      "通灵学院小怪"
+    ],
+    "16716": [
+      "通灵学院小怪",
+      "拉文尼亚",
+      "军需官兹格雷斯",
+      "黑下小怪"
+    ],
+    "16717": [
+      "不可宽恕者"
+    ],
+    "16715": [
+      "烟网蛛后"
+    ],
+    "16718": [
+      "奴役者基兹鲁尔"
+    ],
+    "16719": [
+      "瑞文戴尔男爵"
+    ],
+    "16720": [
+      "黑暗院长加丁"
+    ],
+    "16706": [
+      "达基萨斯将军"
+    ]
+  },
+  "baseItems": {
+    "16714": {
+      "id": 16714,
+      "name": "野性之心护腕",
+      "quality": "rare",
+      "icon": "/icons/game/inv_bracer_09.jpg",
+      "itemLevel": 57,
+      "binding": "装备后绑定",
+      "slot": "手腕",
+      "type": "皮甲",
+      "armor": 71,
+      "stats": [
+        "+15 智力",
+        "+5 力量"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多9点。",
+        "提高所有法术和魔法效果所造成的伤害，最多3点。"
+      ],
+      "requiredLevel": 52,
+      "sellPrice": 10726,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "斯坦索姆及通灵学院小怪 · 斯坦索姆公共街区／两翼小怪；通灵学院小怪",
+        "url": "https://db.icy-veins.com/wow-forever/items/16714",
+        "t0": {
+          "id": 16714,
+          "name": "野性之心护腕",
+          "dropboss": "斯坦索姆及通灵学院小怪",
+          "zone": "斯坦索姆公共街区／两翼小怪；通灵学院小怪",
+          "auction": true,
+          "binding": "装备后绑定",
+          "detail": "当前掉落记录包括尖叫/哀嚎的女妖、红衣审查者、通灵学院染病食尸鬼。不是专属某一只首领；可直接在拍卖行买未绑定护腕。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16714"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16714"
+    },
+    "16716": {
+      "id": 16716,
+      "name": "野性之心腰带",
+      "quality": "rare",
+      "icon": "/icons/game/inv_belt_15.jpg",
+      "itemLevel": 58,
+      "binding": "装备后绑定",
+      "slot": "腰部",
+      "type": "皮甲",
+      "armor": 93,
+      "stats": [
+        "+17 智力",
+        "+10 精神",
+        "+9 耐力"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多11点。",
+        "提高所有法术和魔法效果所造成的伤害，最多4点。"
+      ],
+      "requiredLevel": 53,
+      "sellPrice": 11369,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "通灵学院／黑石塔小怪；拉文尼亚／军需官兹格雷斯 · 通灵学院后段；黑石塔下层",
+        "url": "https://db.icy-veins.com/wow-forever/items/16716",
+        "t0": {
+          "id": 16716,
+          "name": "野性之心腰带",
+          "dropboss": "通灵学院／黑石塔小怪；拉文尼亚／军需官兹格雷斯",
+          "zone": "通灵学院后段；黑石塔下层",
+          "auction": true,
+          "binding": "装备后绑定",
+          "detail": "当前掉落记录包括通灵学院小怪、拉文尼亚、黑下军需官兹格雷斯及兽人小怪；可直接买拍卖行未绑定腰带。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16716"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16716"
+    },
+    "16717": {
+      "id": 16717,
+      "name": "野性之心手套",
+      "quality": "rare",
+      "icon": "/icons/game/inv_gauntlets_17.jpg",
+      "itemLevel": 59,
+      "binding": "装备后绑定",
+      "slot": "手",
+      "type": "皮甲",
+      "armor": 105,
+      "stats": [
+        "+21 精神",
+        "+9 智力"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多11点。",
+        "提高所有法术和魔法效果所造成的伤害，最多4点。"
+      ],
+      "requiredLevel": 54,
+      "sellPrice": 11937,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "不可宽恕者 · 斯坦索姆前段公共街区·市场区连接拱廊",
+        "url": "https://db.icy-veins.com/wow-forever/items/16717",
+        "t0": {
+          "id": 16717,
+          "name": "野性之心手套",
+          "dropboss": "不可宽恕者",
+          "zone": "斯坦索姆前段公共街区·市场区连接拱廊",
+          "auction": true,
+          "binding": "装备后绑定",
+          "detail": "沿正门路线前往不可宽恕者触发拱廊，不能只跟血色队直冲堡垒。手套装备后绑定，可买拍卖行未绑定件。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16717"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16717"
+    },
+    "16715": {
+      "id": 16715,
+      "name": "野性之心长靴",
+      "quality": "rare",
+      "icon": "/icons/game/inv_boots_08.jpg",
+      "itemLevel": 59,
+      "binding": "拾取后绑定",
+      "slot": "脚",
+      "type": "皮甲",
+      "armor": 115,
+      "stats": [
+        "+17 精神",
+        "+10 耐力",
+        "+9 智力"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多11点。",
+        "提高所有法术和魔法效果所造成的伤害，最多4点。"
+      ],
+      "requiredLevel": 54,
+      "sellPrice": 17812,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "烟网蛛后 · 黑石塔下层（黑下）·蜘蛛区",
+        "url": "https://db.icy-veins.com/wow-forever/items/16715",
+        "t0": {
+          "id": 16715,
+          "name": "野性之心长靴",
+          "dropboss": "烟网蛛后",
+          "zone": "黑石塔下层（黑下）·蜘蛛区",
+          "auction": false,
+          "binding": "拾取后绑定",
+          "detail": "黑下蜘蛛隧道的烟网蛛后；拾取后绑定，需亲自取得。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16715"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16715"
+    },
+    "16718": {
+      "id": 16718,
+      "name": "野性之心肩甲",
+      "quality": "rare",
+      "icon": "/icons/game/inv_shoulder_01.jpg",
+      "itemLevel": 60,
+      "binding": "拾取后绑定",
+      "slot": "肩部",
+      "type": "皮甲",
+      "armor": 127,
+      "stats": [
+        "+18 智力",
+        "+9 耐力",
+        "+8 精神"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多20点。",
+        "提高所有法术和魔法效果所造成的伤害，最多7点。"
+      ],
+      "requiredLevel": 55,
+      "sellPrice": 18703,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "奴役者基兹鲁尔 · 黑石塔下层（黑下）·座狼区",
+        "url": "https://db.icy-veins.com/wow-forever/items/16718",
+        "t0": {
+          "id": 16718,
+          "name": "野性之心肩甲",
+          "dropboss": "奴役者基兹鲁尔",
+          "zone": "黑石塔下层（黑下）·座狼区",
+          "auction": false,
+          "binding": "拾取后绑定",
+          "detail": "击杀哈雷肯后出现奴役者基兹鲁尔，由后者掉落；拾取后绑定，需亲自取得。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16718"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16718"
+    },
+    "16719": {
+      "id": 16719,
+      "name": "野性之心褶裙",
+      "quality": "rare",
+      "icon": "/icons/game/inv_pants_08.jpg",
+      "itemLevel": 61,
+      "binding": "拾取后绑定",
+      "slot": "腿部",
+      "type": "皮甲",
+      "armor": 150,
+      "stats": [
+        "+14 智力",
+        "+14 精神",
+        "+14 耐力",
+        "+12 力量"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多24点。",
+        "提高所有法术和魔法效果所造成的伤害，最多8点。"
+      ],
+      "requiredLevel": 56,
+      "sellPrice": 26114,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "瑞文戴尔男爵 · 斯坦索姆DK区（亡灵区）·尾王房",
+        "url": "https://db.icy-veins.com/wow-forever/items/16719",
+        "t0": {
+          "id": 16719,
+          "name": "野性之心褶裙",
+          "dropboss": "瑞文戴尔男爵",
+          "zone": "斯坦索姆DK区（亡灵区）·尾王房",
+          "auction": false,
+          "binding": "拾取后绑定",
+          "detail": "走仆从入口亡灵路线并完成三塔、屠宰场事件，击杀瑞文戴尔男爵；拾取后绑定。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16719"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16719"
+    },
+    "16720": {
+      "id": 16720,
+      "name": "野性之心兜帽",
+      "quality": "rare",
+      "icon": "/icons/game/inv_helmet_27.jpg",
+      "itemLevel": 62,
+      "binding": "拾取后绑定",
+      "slot": "头部",
+      "type": "皮甲",
+      "armor": 141,
+      "stats": [
+        "+20 智力",
+        "+20 精神",
+        "+10 耐力",
+        "+6 力量"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多15点。",
+        "提高所有法术和魔法效果所造成的伤害，最多5点。"
+      ],
+      "requiredLevel": 57,
+      "sellPrice": 20620,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "黑暗院长加丁 · 通灵学院·院长书房／最终事件",
+        "url": "https://db.icy-veins.com/wow-forever/items/16720",
+        "t0": {
+          "id": 16720,
+          "name": "野性之心兜帽",
+          "dropboss": "黑暗院长加丁",
+          "zone": "通灵学院·院长书房／最终事件",
+          "auction": false,
+          "binding": "拾取后绑定",
+          "detail": "完成学院末段六房间首领后击杀黑暗院长加丁；拾取后绑定。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16720"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16720"
+    },
+    "16706": {
+      "id": 16706,
+      "name": "野性之心外衣",
+      "quality": "rare",
+      "icon": "/icons/game/inv_chest_plate06.jpg",
+      "itemLevel": 63,
+      "binding": "拾取后绑定",
+      "slot": "胸部",
+      "type": "皮甲",
+      "armor": 176,
+      "stats": [
+        "+20 智力",
+        "+20 精神",
+        "+13 耐力"
+      ],
+      "equip": [
+        "使法术和魔法效果的治疗效果提高最多11点。",
+        "提高所有法术和魔法效果所造成的伤害，最多4点。"
+      ],
+      "requiredLevel": 58,
+      "sellPrice": 28791,
+      "basis": "forever-runtime",
+      "source": {
+        "kind": "T0 升级底装",
+        "text": "达基萨斯将军 · 黑石塔上层（黑上）·最终大殿",
+        "url": "https://db.icy-veins.com/wow-forever/items/16706",
+        "t0": {
+          "id": 16706,
+          "name": "野性之心外衣",
+          "dropboss": "达基萨斯将军",
+          "zone": "黑石塔上层（黑上）·最终大殿",
+          "auction": false,
+          "binding": "拾取后绑定",
+          "detail": "黑上最终首领达基萨斯将军；拾取后绑定。",
+          "url": "https://db.icy-veins.com/wow-forever/items/16706"
+        }
+      },
+      "dataSource": "https://wowhandbook.com/zh/bis/druid/",
+      "itemUrl": "https://db.icy-veins.com/wow-forever/items/16706"
+    }
+  },
+  "baseSet": {
+    "id": 185,
+    "name": "野性之心",
+    "items": [
+      16716,
+      16715,
+      16714,
+      16720,
+      16706,
+      16718,
+      16719,
+      16717
+    ],
+    "bonuses": [
+      [
+        2,
+        "+8 所有魔法抗性。"
+      ],
+      [
+        3,
+        "+30 攻击强度。"
+      ],
+      [
+        3,
+        "提高所有法术和魔法效果所造成的伤害和治疗效果，最多18点。"
+      ],
+      [
+        4,
+        "在战斗中被击中时，有5%的几率使你的移动速度提高10%，持续8秒。每60秒只能触发一次。"
+      ],
+      [
+        5,
+        "施放法术时有几率恢复200点法力值；近战攻击时有几率在5秒内恢复20点能量；被近战攻击命中时有几率产生10点怒气。"
+      ],
+      [
+        6,
+        "每5秒回复8点法力值。"
+      ]
+    ],
+    "source": "https://db.icy-veins.com/wow-forever/items/16714"
+  }
+}
