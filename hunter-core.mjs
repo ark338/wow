@@ -1,3 +1,4 @@
+import {uniqueGroup} from './custom-core.mjs';
 export const HUNTER_SLOTS=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2','Weapon','Off Hand','Ranged'];
 export const hunterSettings={target:'raid',hitTalent:0,trapTalent:0,external:0,customCap:8};
 export const slotType=s=>s.replace(/[12]$/,'');
@@ -10,7 +11,7 @@ export function validateHunter(loadout,db,hd){const errors=[],ids=new Set(),grou
   if(i.future||i.sourcePending)errors.push(`${i.name} 属于后续阶段或来源待核实，不能用于当前方案`);
   if(ids.has(id))errors.push(`${i.name} 重复选择；双戒／双饰品采用不同物品 ID`);ids.add(id);
   if(i.classes?.length&&!i.classes.includes('hunter'))errors.push(`${i.name} 有其他职业限制`);
-  if(i.uniqueEquipped){if(groups.has(i.uniqueEquipped))errors.push('唯一装备冲突：'+i.uniqueEquipped);groups.add(i.uniqueEquipped);}
+  if(i.uniqueEquipped){if(groups.has(uniqueGroup(i.uniqueEquipped)))errors.push('唯一装备冲突：'+i.uniqueEquipped);groups.add(uniqueGroup(i.uniqueEquipped));}
  }
  if(hd.items[loadout.Weapon]?.twoHand&&loadout['Off Hand'])errors.push('双手武器不能搭配副手');return errors;
 }

@@ -1,3 +1,4 @@
+import {uniqueGroup} from './custom-core.mjs';
 // All hit quantities are percentage points, never rating or probabilities.
 export const SLOTS = ['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2','Weapon','Off Hand','Relic'];
 export const slotType = slot => slot.replace(/[12]$/, '');
@@ -20,8 +21,8 @@ export function validate(loadout, db, hd) {
     if(seen.has(id)) errors.push(`${i.name} 被重复选择；本工具采用不同物品 ID 的双戒／双饰品方案`);
     seen.add(id);
     if(i.uniqueEquipped) {
-      if(groups.has(i.uniqueEquipped)) errors.push(`唯一装备冲突：${i.uniqueEquipped}`);
-      groups.add(i.uniqueEquipped);
+      if(groups.has(uniqueGroup(i.uniqueEquipped))) errors.push(`唯一装备冲突：${i.uniqueEquipped}`);
+      groups.add(uniqueGroup(i.uniqueEquipped));
     }
   }
   if(hd.items[loadout.Weapon]?.twoHand && loadout['Off Hand']) errors.push('双手武器与副手不能同时装备');
