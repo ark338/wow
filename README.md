@@ -1,6 +1,6 @@
 # 翡翠梦境 · 无限服德鲁伊装备手册
 
-公开网站：https://ark338.github.io/wow-druid-atlas/
+GitHub Pages 地址（启用发布后）：https://ark338.github.io/wow/
 
 中国无限服部落，猫、熊、平衡、恢复四系的 PVE / PVP 装备查询与配装工具。
 
@@ -13,7 +13,7 @@
 
 纯静态 HTML / CSS / JavaScript，无需构建，无数据库或后端。GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 保留原样静态文件。
 
-本地使用任意静态 HTTP 服务，例如 `python3 -m http.server 8000`，再打开 `http://localhost:8000/`。模块与数据加载需要 HTTP，不要直接双击 HTML 文件。
+本地使用任意静态 HTTP 服务，例如 `python3 -m http.server 3000`，再打开 `http://localhost:3000/`。模块与数据加载需要 HTTP，不要直接双击 HTML 文件。
 
 ## 资料范围
 
