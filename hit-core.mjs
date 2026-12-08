@@ -57,7 +57,7 @@ export function evaluate(loadout, settings, db, hd) {
   const cap=healing?0:settings.target==='custom'?bounded(settings.customCap):capFor(settings.purpose,settings.target);
   const talent=healing?0:bounded(settings.talent,2)*2;
   const external=healing?0:bounded(settings.external);
-  const gear=result.stats.Hit||0;
+  const gear=(result.stats.Hit||0)+(settings.purpose==='spell'?(result.stats['Spell Hit']||0):settings.purpose==='melee'?(result.stats['Melee Hit']||0):0);
   const hit=round(gear+talent+external);
   const effective=healing?0:hit;
   return {...result,errors,warnings,cap,talent,external,gear,hit,effective,need:round(Math.max(0,cap-talent-external)),gap:round(Math.max(0,cap-effective)),over:round(Math.max(0,effective-cap)),valid:!errors.length,healing};

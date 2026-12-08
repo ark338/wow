@@ -1,12 +1,15 @@
+import {CUSTOM_KEYS,validCustomEntries} from './custom-core.mjs';
+import {HUNTER_SLOTS} from './hunter-core.mjs';
 import {SLOTS} from './hit-core.mjs';
 import {FORM_DEFAULTS} from './form-core.mjs';
 import {tierGuide} from './tier-guide-data.js';
 
 const specs=['cat','bear','balance','resto'], modes=['pve','pvp'];
 export const DATA_KEYS=['druid-wishlist-v1','druid-owned-v1','druid-tier-progress-v1','druid-routes-v1',
- ...specs.flatMap(s=>modes.flatMap(m=>[`druid-character-v1-${s}-${m}`,`druid-hit-v2-${s}-${m}`]))];
+ ...specs.flatMap(s=>modes.flatMap(m=>[`druid-character-v1-${s}-${m}`,`druid-hit-v2-${s}-${m}`])),
+ 'hunter-wishlist-v1','hunter-owned-v1','hunter-routes-v1','hunter-tier-progress-v1',...['bm','mm','sv'].flatMap(s=>modes.map(m=>`hunter-character-v1-${s}-${m}`)),...Object.values(CUSTOM_KEYS)];
 export const UNDO_KEY='druid-transfer-undo-v1';
-const MAX_LENGTH=300000, tag='DRUID1', tierIds=tierGuide.stages.flatMap(s=>s.steps.map(step=>step.id));
+const MAX_LENGTH=3000000, tag='DRUID1', tierIds=tierGuide.stages.flatMap(s=>s.steps.map(step=>step.id));
 const fail=message=>{throw new Error(message)};
 const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype;
 const fields=(x,keys)=>object(x)&&Object.keys(x).every(k=>keys.includes(k));
@@ -16,6 +19,12 @@ const loadout=x=>fields(x,SLOTS)&&Object.values(x).every(itemId);
 const ids=x=>Array.isArray(x)&&x.length<=5000&&x.every(n=>itemId(n)&&n>0);
 const enumOrMissing=(x,key,values)=>x[key]===undefined||values.includes(x[key]);
 function validValue(key,value){
+ if(Object.values(CUSTOM_KEYS).includes(key))return validCustomEntries(value,key.endsWith('hunter')?'hunter':'druid');
+ if(['hunter-wishlist-v1','hunter-owned-v1'].includes(key))return ids(value);
+ if(key==='hunter-tier-progress-v1')return Array.isArray(value)&&value.length<=200&&value.every(id=>tierIds.includes(id));
+ if(key==='hunter-routes-v1')return fields(value,['category','hideOwned','includeBases','spec','mode'])&&enumOrMissing(value,'category',['all','dungeon','quest','other'])&&enumOrMissing(value,'spec',['all','bm','mm','sv'])&&enumOrMissing(value,'mode',['all',...modes])&&['hideOwned','includeBases'].every(k=>value[k]===undefined||typeof value[k]==='boolean');
+ if(key.startsWith('hunter-character-')){const ld=x=>fields(x,HUNTER_SLOTS)&&Object.values(x).every(itemId);if(!fields(value,['current','baseline','label','settings'])||!ld(value.current)||(value.baseline!=null&&!ld(value.baseline))||(value.label!==undefined&&(typeof value.label!=='string'||value.label.length>160)))return false;const v=value.settings;return fields(v,['target','hitTalent','trapTalent','external','customCap'])&&['raid','player','custom'].includes(v.target)&&[0,1,2,3].includes(v.hitTalent)&&[0,1,2].includes(v.trapTalent)&&num(v.external,30)&&num(v.customCap,30);}
+
  if(['druid-wishlist-v1','druid-owned-v1'].includes(key))return ids(value);
  if(key==='druid-tier-progress-v1')return Array.isArray(value)&&value.length<=200&&value.every(id=>tierIds.includes(id));
  if(key==='druid-routes-v1')return fields(value,['category','hideOwned','includeBases','spec','mode'])&&
@@ -69,16 +78,17 @@ export async function decodeTransfer(input){
  validateRecords(data.records);return data;
 }
 export function recordSummary(records){
- return {favorites:(records['druid-wishlist-v1']||[]).length,owned:(records['druid-owned-v1']||[]).length,
-  progress:(records['druid-tier-progress-v1']||[]).length,characters:Object.keys(records).filter(k=>k.startsWith('druid-character-')).length,
+ return {customItems:Object.values(CUSTOM_KEYS).reduce((n,k)=>n+(records[k]||[]).length,0),favorites:(records['druid-wishlist-v1']||[]).length+(records['hunter-wishlist-v1']||[]).length,owned:(records['druid-owned-v1']||[]).length+(records['hunter-owned-v1']||[]).length,
+  progress:(records['druid-tier-progress-v1']||[]).length+(records['hunter-tier-progress-v1']||[]).length,characters:Object.keys(records).filter(k=>k.includes('-character-')).length,
   hitPlans:Object.keys(records).filter(k=>k.startsWith('druid-hit-')).length};
 }
 export function mergeRecords(local,incoming,mode='merge'){
  validateRecords(local);validateRecords(incoming);
  if(!['merge','replace'].includes(mode))fail('请选择有效的导入方式。');
  const next=mode==='replace'?structuredClone(incoming):{...structuredClone(local),...structuredClone(incoming)};
- if(mode==='merge')for(const key of DATA_KEYS.slice(0,3))if(incoming[key])next[key]=[...new Set([...(local[key]||[]),...incoming[key]])];
- return next;
+ if(mode==='merge')for(const key of ['druid-wishlist-v1','druid-owned-v1','druid-tier-progress-v1','hunter-wishlist-v1','hunter-owned-v1','hunter-tier-progress-v1'])if(incoming[key])next[key]=[...new Set([...(local[key]||[]),...incoming[key]])];
+ if(mode==='merge')for(const key of Object.values(CUSTOM_KEYS))if(incoming[key]){const map=new Map((local[key]||[]).map(e=>[e.id,e]));for(const e of incoming[key])map.set(e.id,e);next[key]=[...map.values()];}
+ validateRecords(next);return next;
 }
 const rawSnapshot=storage=>Object.fromEntries(DATA_KEYS.map(k=>[k,storage.getItem(k)]));
 function writeRaw(storage,raw){for(const key of DATA_KEYS){if(raw[key]===null)storage.removeItem(key);else storage.setItem(key,raw[key])}}
@@ -99,8 +109,8 @@ export function hasImportUndo(storage){try{return !!readUndo(storage)}catch{retu
 function readUndo(storage){
  const raw=storage.getItem(UNDO_KEY);if(!raw)return null;
  const backup=JSON.parse(raw);
- if(!fields(backup,['version','raw'])||backup.version!==1||!fields(backup.raw,DATA_KEYS)||Object.keys(backup.raw).length!==DATA_KEYS.length||
+ if(!fields(backup,['version','raw'])||backup.version!==1||!fields(backup.raw,DATA_KEYS)||
   Object.values(backup.raw).some(v=>v!==null&&typeof v!=='string'))fail('导入备份格式不正确。');
- return backup.raw;
+ return {...rawSnapshot(storage),...backup.raw};
 }
 export function undoImport(storage){const raw=readUndo(storage);if(!raw)fail('没有可撤销的导入。');transaction(storage,raw);storage.removeItem(UNDO_KEY)}

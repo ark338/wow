@@ -1,3 +1,4 @@
+import {itemIcon} from './custom-core.mjs';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 import {formPanel} from './form-panel.js';
 import {formDefaults,cleanFormSettings} from './form-core.mjs';
@@ -7,12 +8,12 @@ import {emptyLoadout,cleanLoadout,equipItem,itemChoices} from './character-core.
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const names={cat:'猫德',bear:'熊德',balance:'平衡',resto:'恢复'};
 const icons={cat:'ability_druid_catform',bear:'ability_racial_bearform',balance:'spell_nature_starfall',resto:'spell_nature_healingtouch'};
-const statNames={Strength:'力量',Agility:'敏捷',Stamina:'耐力',Intellect:'智力',Spirit:'精神',Armor:'装备护甲',Hit:'命中', 'Critical Strike':'通用暴击','Physical Critical Strike':'额外物理暴击','Spell Critical Strike':'额外法术暴击',Haste:'急速',Dodge:'躲闪',Defense:'防御','Attack Power':'攻击强度','Weapon DPS':'武器每秒伤害','Weapon Damage':'装备额外武器伤害','Spell Power':'法术强度',Healing:'治疗效果','Mana per 5 sec':'每 5 秒回蓝','Health per 5 sec':'每 5 秒回血','Expertise Rating':'精准等级',Expertise:'精准','Spell Penetration':'法术穿透','Arcane Damage':'奥术伤害','Nature Damage':'自然伤害','Fire Damage':'火焰伤害','Arcane Resistance':'奥术抗性','Fire Resistance':'火焰抗性','Frost Resistance':'冰霜抗性','Nature Resistance':'自然抗性','Shadow Resistance':'暗影抗性'};
-const groups=[['基础属性',['Strength','Agility','Stamina','Intellect','Spirit']],['物理与防御',['Armor','Attack Power','Hit','Critical Strike','Physical Critical Strike','Spell Critical Strike','Haste','Dodge','Defense','Expertise Rating','Expertise','Weapon DPS','Weapon Damage']],['法术与恢复',['Spell Power','Healing','Mana per 5 sec','Health per 5 sec','Spell Penetration','Arcane Damage','Nature Damage','Fire Damage']],['抗性',['Arcane Resistance','Fire Resistance','Frost Resistance','Nature Resistance','Shadow Resistance']]];
-const percentages=new Set(['Hit','Critical Strike','Physical Critical Strike','Spell Critical Strike','Haste','Dodge','Expertise']);
+const statNames={Strength:'力量',Agility:'敏捷',Stamina:'耐力',Intellect:'智力',Spirit:'精神',Armor:'装备护甲',Hit:'命中','Melee Hit':'近战专属命中','Spell Hit':'法术专属命中', 'Critical Strike':'通用暴击','Physical Critical Strike':'额外物理暴击','Spell Critical Strike':'额外法术暴击',Haste:'急速',Dodge:'躲闪',Defense:'防御','Attack Power':'攻击强度','Weapon DPS':'武器每秒伤害','Weapon Damage':'装备额外武器伤害','Spell Power':'法术强度',Healing:'治疗效果','Mana per 5 sec':'每 5 秒回蓝','Health per 5 sec':'每 5 秒回血','Expertise Rating':'精准等级',Expertise:'精准','Spell Penetration':'法术穿透','Arcane Damage':'奥术伤害','Nature Damage':'自然伤害','Fire Damage':'火焰伤害','Arcane Resistance':'奥术抗性','Fire Resistance':'火焰抗性','Frost Resistance':'冰霜抗性','Nature Resistance':'自然抗性','Shadow Resistance':'暗影抗性'};
+const groups=[['基础属性',['Strength','Agility','Stamina','Intellect','Spirit']],['物理与防御',['Armor','Attack Power','Hit','Melee Hit','Spell Hit','Critical Strike','Physical Critical Strike','Spell Critical Strike','Haste','Dodge','Defense','Expertise Rating','Expertise','Weapon DPS','Weapon Damage']],['法术与恢复',['Spell Power','Healing','Mana per 5 sec','Health per 5 sec','Spell Penetration','Arcane Damage','Nature Damage','Fire Damage']],['抗性',['Arcane Resistance','Fire Resistance','Frost Resistance','Nature Resistance','Shadow Resistance']]];
+const percentages=new Set(['Hit','Melee Hit','Spell Hit','Critical Strike','Physical Critical Strike','Spell Critical Strike','Haste','Dodge','Expertise']);
 const fmt=(k,v)=>`${round(v)}${percentages.has(k)?'%':''}`;
 const difference=(k,v)=>`${v>0?'+':''}${round(v)}${percentages.has(k)?' 个百分点':''}`;
-const icon=i=>'assets/'+i.icon.split('/').pop();
+const icon=i=>itemIcon(i);
 const left=['Head','Neck','Shoulder','Back','Chest','Wrist'];
 const right=['Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2'];
 

@@ -1,4 +1,4 @@
-const names={cat:'猫德',bear:'熊德',balance:'平衡',resto:'恢复'};
+const names={bm:'野兽控制',mm:'射击',sv:'生存',cat:'猫德',bear:'熊德',balance:'平衡',resto:'恢复'};
 export function specLabels(db,id){
  return Object.entries(db.rankings).flatMap(([spec,modes])=>{const found=Object.entries(modes).filter(([,slots])=>Object.values(slots).some(es=>es.some(e=>Number(e.id)===id))).map(([mode])=>mode.toUpperCase());return found.length?[`${names[spec]} · ${found.join(' / ')}`]:[];});
 }
@@ -31,7 +31,7 @@ export function acquisitionEntries(db,meta,id,{includeBases=true}={}){
  if(source.kind.includes('任务')){
   const u=source.upgrade,q=override.quest;
   const title=u?`T0.5 第 ${u.stage} 阶段 · ${u.stageName}`:q?.name||source.text.split(' · ')[0];
-  const entries=[{id,category:'quest',destination:q?.zone||'奥格瑞玛 · T0.5 升级链',key:q?.id||title,title,relation:'reward',quest:q,upgrade:u,urls:[q?.url,source.url].filter(Boolean)}];
+  const entries=[{id,category:'quest',destination:q?.zone||(u?'奥格瑞玛 · T0.5 升级链':'任务奖励 · 区域待核实'),key:q?.id||title,title,relation:'reward',quest:q,upgrade:u,urls:[q?.url,source.url].filter(Boolean)}];
   if(u&&includeBases){for(const key of meta.bases[u.prerequisite.id]||[]){const e=encounterEntry(key,'base',u.prerequisite);if(e)entries.push(e);}}
   const steps=[...(q?.dungeonSteps||[]),...(u?(meta.upgradeSteps||[]).filter(s=>s.stage<=u.stage):[])];
   const described=new Set(steps.map(s=>s.key));
@@ -42,7 +42,8 @@ export function acquisitionEntries(db,meta,id,{includeBases=true}={}){
  if(encounterKeys.length)return encounterKeys.map(key=>encounterEntry(key)).filter(Boolean);
  let destination=override.destination;
  if(!destination){
-  if(source.kind.includes('专业'))destination='专业制造';
+  if(source.kind.includes('待核实'))destination='来源待核实';
+  else if(source.kind.includes('专业'))destination='专业制造';
   else if(source.currency)destination='藏宝海湾 · 雷亚尔兑换';
   else if(source.kind.includes('世界'))destination='世界掉落／拍卖行';
   else if(source.kind.includes('活动')||source.text.includes('暗月马戏团'))destination='暗月马戏团';
@@ -60,7 +61,7 @@ export function buildRoutes(db,meta,wishlist,{owned=new Set(),hideOwned=false,in
  const matchesQuery=e=>!term||[db.items[e.id].name,e.id,db.items[e.id].slot,db.items[e.id].source.text,e.title,e.destination,e.base?.name,e.base?.id,e.encounter?.location,e.encounter?.note,e.quest?.name,e.quest?.chain,e.questStep?.name,e.questStep?.text,...specLabels(db,e.id)].join(' ').toLocaleLowerCase().includes(term);
  const searched=entries.filter(matchesQuery);
  const countable=[...new Set(allEntries.filter(e=>matchesQuery(e)&&(category==='all'||e.category===category)&&(destination==='all'||e.destination===destination)).map(e=>e.id))];
- const specCounts=Object.fromEntries(['all',...Object.keys(names)].map(sp=>[sp,countable.filter(id=>fitsRouteSpec(db,id,sp,mode)).length]));
+ const specCounts=Object.fromEntries(['all',...Object.keys(db.rankings)].map(sp=>[sp,countable.filter(id=>fitsRouteSpec(db,id,sp,mode)).length]));
  const categories=Object.fromEntries(['all','dungeon','quest','other'].map(c=>[c,new Set(searched.filter(e=>c==='all'||e.category===c).map(e=>e.id)).size]));
  const categoryBases=Object.fromEntries(['all','dungeon','quest','other'].map(c=>[c,new Set(searched.filter(e=>(c==='all'||e.category===c)&&e.relation==='base').map(e=>e.base.id)).size]));
  const inCategory=searched.filter(e=>category==='all'||e.category===category);
