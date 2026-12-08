@@ -1221,6 +1221,28 @@
       "note": "《最后的准备》收集黑石护腕的可选区域；上、下层合计40个即可，无需两边各刷40个。",
       "url": "https://db.icy-veins.com/wow-forever/quests/8994",
       "category": "dungeon"
+    },
+    "殉教者塞卡": {
+      "name": "殉教者塞卡",
+      "destination": "祖尔法拉克",
+      "route": "optional",
+      "type": "normal",
+      "order": 20,
+      "location": "圣甲虫祭坛",
+      "note": "常驻首领，非稀有；前置《摩沙鲁的预言》取得第一块石板。普通速刷队可能跳过，先确认任务路线。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/3527",
+      "category": "dungeon"
+    },
+    "水占师维蕾萨": {
+      "name": "水占师维蕾萨",
+      "destination": "祖尔法拉克",
+      "route": "optional",
+      "type": "normal",
+      "order": 30,
+      "location": "加兹瑞拉水池附近",
+      "note": "常驻首领，非稀有、无需召唤加兹瑞拉；前置《摩沙鲁的预言》取得第二块石板。普通速刷队可能跳过。",
+      "url": "https://db.icy-veins.com/wow-forever/quests/3527",
+      "category": "dungeon"
     }
   },
   "items": {
@@ -2138,6 +2160,39 @@
       "encounters": [
         "档案管理员加尔福特"
       ]
+    },
+    "270117": {
+      "quest": {
+        "id": "3528",
+        "name": "神灵哈卡",
+        "zone": "塔纳利斯／阿塔哈卡神庙",
+        "url": "https://db.icy-veins.com/wow-forever/quests/3528",
+        "encounters": [],
+        "chain": "尖啸者的灵魂 → 摩沙鲁的预言 → 远古之卵 → 神灵哈卡。最终任务最低40级可接；带哈卡之卵进神庙完成召唤事件，装满后回热砂港叶基亚交付，四选一。前置《摩沙鲁的预言》还需进入祖尔法拉克。",
+        "dungeonSteps": [
+          {
+            "key": "殉教者塞卡",
+            "name": "摩沙鲁的预言（前置）",
+            "text": "先接《摩沙鲁的预言》，从殉教者塞卡取得第一块摩沙鲁石板；再取第二块石板回叶基亚处交付，继续远古之卵与神灵哈卡。已经完成的前置无需重刷。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/3527"
+          },
+          {
+            "key": "水占师维蕾萨",
+            "name": "摩沙鲁的预言（前置）",
+            "text": "先接《摩沙鲁的预言》，从水占师维蕾萨取得第二块摩沙鲁石板；与第一块一起回交后继续后续。无需为石板召唤加兹瑞拉。",
+            "role": "prerequisite",
+            "url": "https://db.icy-veins.com/wow-forever/quests/3527"
+          },
+          {
+            "key": "哈卡的化身",
+            "name": "神灵哈卡",
+            "text": "完成《远古之卵》后携哈卡之卵入神庙堕神圣地，杀嗜血者、用哈卡莱血液灭火，召出并击败哈卡的化身；将装满的哈卡之卵交热砂港叶基亚，任选变形者头盔。任务召唤、非稀有；头盔为交任务奖励，不能拍卖行买。",
+            "role": "objective",
+            "url": "https://db.icy-veins.com/wow-forever/quests/3528"
+          }
+        ]
+      }
     }
   },
   "bases": {
