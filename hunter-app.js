@@ -5,13 +5,12 @@ import {HUNTER_SLOTS as SLOTS,slotType,round,emptyHunter,cleanHunter,equipHunter
 import {esc,itemIcon,itemTooltip,itemSource,link} from './item-ui.js?v=20261209-workspace';
 import {applyCustom,readCustom,installCustomRoutes} from './custom-core.mjs';
 import {setupCustom} from './custom-ui.js?v=20261209-workspace';
-import {setupTransfer} from './transfer-ui.js?v=20261209-workspace';
+import {setupTransfer} from './transfer-ui.js?v=20261209-direct';
 import {setupSetTooltips} from './set-tooltips.js';
 import {setupEquipmentHover} from './equipment-tooltip.js';
-import {createWishlistRoutes} from './wishlist-routes.js?v=20261209-workspace';
-import {createEquipmentTasks} from './equipment-tasks.js?v=20261209-workspace';
-import {normalizeView,workspaceHash,readWorkspaceHash} from './workspace-navigation.mjs?v=20261209-workspace';
-let db,hd,rd,routePlanner,hover,plan,gearChoices,tasks,state={spec:'mm',mode:'pve',view:'character',selected:'Head'},wish=new Set(),owned=new Set(),undo=null,timer,pickerQuery='';
+import {createWishlistRoutes} from './wishlist-routes.js?v=20261209-direct';
+import {normalizeView,workspaceHash,readWorkspaceHash} from './workspace-navigation.mjs?v=20261209-direct';
+let db,hd,rd,routePlanner,hover,plan,gearChoices,state={spec:'mm',mode:'pve',view:'character',selected:'Head'},wish=new Set(),owned=new Set(),undo=null,timer,pickerQuery='';
 const $=s=>document.querySelector(s),specNames={bm:'野兽控制',mm:'射击',sv:'生存'},specIcons={bm:'ability_hunter_beasttaming',mm:'ability_marksmanship',sv:'ability_hunter_swiftstrike'};
 const readSet=key=>{try{return new Set(JSON.parse(localStorage.getItem(key)||'[]').map(Number))}catch{return new Set()}};
 const key=()=>`hunter-character-v1-${state.spec}-${state.mode}`;
@@ -40,21 +39,20 @@ setupTransfer({openModal});
 function readHash(){const r=readWorkspaceHash(location.hash);if(specNames[r.spec])state.spec=r.spec;if(['pve','pvp'].includes(r.mode))state.mode=r.mode;state.view=r.view;history.replaceState(null,'',workspaceHash(state.spec,state.mode,state.view));}
 function navigate(changes){const before=state.spec+'/'+state.mode;Object.assign(state,changes);state.view=normalizeView(state.view);if(before!==state.spec+'/'+state.mode)load();history.replaceState(null,'',workspaceHash(state.spec,state.mode,state.view));render();}
 function render(){
- hover?.hide();gearChoices?.close();routePlanner?.hideTooltip();tasks?.hide();$('.spec-toolbar').hidden=state.view!=='character';
+ hover?.hide();gearChoices?.close();routePlanner?.hideTooltip();$('.spec-toolbar').hidden=state.view!=='character';
  $('.spec-tabs').innerHTML=Object.entries(specNames).map(([k,n])=>`<button class="spec-tab" data-spec="${k}" role="tab" aria-selected="${state.spec===k}"><img src="assets/${specIcons[k]}.jpg" alt="" width="37" height="37"><span><b>${n}</b><small>${k==='sv'?'近远穿插':k==='bm'?'宠物协同':'远程射击'}</small></span></button>`).join('');
  document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===state.mode);b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode))});
- document.querySelectorAll('.guide-tabs [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===(state.view==='routes'?'character':state.view))));document.querySelectorAll('.character-subtabs [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===state.view)));
- $('#wish-count').textContent=wish.size;$('#character-workspace').hidden=state.view==='tasks';$('#character-panel').hidden=state.view!=='character';$('#routes-panel').hidden=state.view!=='routes';$('#tasks-panel').hidden=state.view!=='tasks';
- $('#scope-text').textContent=state.view==='tasks'?'猎人任务装备、前置任务与接取条件；资料待核处保留说明。':'三系 PVE／PVP 配装独立保存；收藏在猎人三系间汇总。';
- if(state.view==='character')renderCharacter();else if(state.view==='routes')routePlanner.show();else tasks.show();
+document.querySelectorAll('.character-subtabs [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===state.view)));
+ $('#wish-count').textContent=wish.size;$('#character-panel').hidden=state.view!=='character';$('#routes-panel').hidden=state.view!=='routes';
+ if(state.view==='character')renderCharacter();else routePlanner.show();
 }
-function refreshSaved(){ $('#wish-count').textContent=wish.size;if(state.view==='routes')routePlanner.refresh();if(state.view==='character')renderCharacter();if(state.view==='tasks')tasks.refresh();}
+function refreshSaved(){ $('#wish-count').textContent=wish.size;if(state.view==='routes')routePlanner.refresh();if(state.view==='character')renderCharacter();}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!db)return;
  if(b.dataset.spec){navigate({spec:b.dataset.spec});return;}if(b.dataset.mode){navigate({mode:b.dataset.mode});return;}if(b.dataset.view){if(b.closest('dialog'))$('#modal').close();navigate({view:b.dataset.view});return;}
  if(b.dataset.hunterSlot){gearChoices.normal();state.selected=b.dataset.hunterSlot;pickerQuery='';renderCharacter();return;}
  if(b.dataset.equip){if(gearChoices.select(state.selected,Number(b.dataset.equip)))return;const r=equipHunter(plan.current,state.selected,Number(b.dataset.equip),db,hd);if(r.errors.length)toast(r.errors.join('；'));else change(r.next);return;}
  const action=b.dataset.hunterAction;if(action){if(action==='default')change(hunterDefault(state.spec,state.mode,db,hd),'推荐组合 · 按实际装备替换');if(action==='baseline'){plan.baseline=structuredClone(plan.current);save();renderCharacter();}if(action==='empty')change(emptyHunter());if(action==='remove'&&!gearChoices.remove(state.selected))change({...plan.current,[state.selected]:0});if(action==='undo'&&undo){plan=undo;undo=null;save();renderCharacter();}return;}
- const a=b.dataset.action,id=Number(b.dataset.id);if(a==='close')$('#modal').close();if(a==='detail')detail(id);if(a==='favorite'&&db.items[id]){const inModal=!!b.closest('dialog');wish.has(id)?wish.delete(id):wish.add(id);persistFavorites();refreshSaved();if(inModal)detail(id);toast(wish.has(id)?'已收藏':'已移出收藏');}if(['method','review'].includes(a))review();if(a==='t05-guide')navigate({view:'tasks'});if(a==='wishlist')navigate({view:'routes'});if(a==='export-wish')csv();
+ const a=b.dataset.action,id=Number(b.dataset.id);if(a==='close')$('#modal').close();if(a==='detail')detail(id);if(a==='favorite'&&db.items[id]){const inModal=!!b.closest('dialog');wish.has(id)?wish.delete(id):wish.add(id);persistFavorites();refreshSaved();if(inModal)detail(id);toast(wish.has(id)?'已收藏':'已移出收藏');}if(['method','review'].includes(a))review();if(a==='wishlist')navigate({view:'routes'});if(a==='export-wish')csv();
 });
 document.addEventListener('change',e=>{const el=e.target;if(el.dataset.owned){const id=Number(el.dataset.owned);el.checked?owned.add(id):owned.delete(id);persistFavorites();refreshSaved();}});
 document.addEventListener('input',e=>{if(e.target.id==='hunter-picker-search'){pickerQuery=e.target.value;renderPicker();}});window.addEventListener('hashchange',()=>{readHash();load();render();});
@@ -63,5 +61,5 @@ try{
  applyCustom(db,hd,readCustom(localStorage,'hunter'),names);installCustomRoutes(rd,readCustom(localStorage,'hunter'));setupCustom({cls:'hunter',db,names,openModal});setupAcquisition({cls:'hunter',db,openModal});wish=readSet('hunter-wishlist-v1');owned=readSet('hunter-owned-v1');readHash();load();
  gearChoices=createLoadoutOptions({root:$('#character-panel'),db,slots:SLOTS,slotName,allowed:allowedAlternative,getPlan:()=>plan,cls:'hunter',getPlanningScopes:planningScopes,getOwned:()=>owned,meta:rd,onDetail:detail,toast,render:renderCharacter,onSelect:slot=>{state.selected=slot;pickerQuery='';renderCharacter();},onAlternatives:next=>{undo=structuredClone(plan);plan.alternatives=next;save();renderCharacter();},onEquip:(slot,id)=>{state.selected=slot;const r=equipHunter(plan.current,slot,id,db,hd);if(r.errors.length)toast(r.errors.join('；'));else change(r.next);}});
  setupSetTooltips(db);hover=setupEquipmentHover($('#character-panel'),{id:'hunter-equipment-hover',renderItem:id=>itemTooltip(db,db.items[id]||rd.baseItems[id],plan.current)});routePlanner=createWishlistRoutes(db,rd,{getWish:()=>wish,getOwned:()=>owned,tooltip,showBaseDetail:detail,storagePrefix:'hunter'});
- tasks=createEquipmentTasks({db,cls:'hunter',getWish:()=>wish,getOwned:()=>owned,tooltip,onDetail:detail,toast});render();
+ render();
 }catch(e){$('#app-error').hidden=false;$('#app-error').textContent='猎人资料加载失败：'+e.message;console.error(e);}
