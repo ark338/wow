@@ -1,5 +1,5 @@
 import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
-import {createLoadoutOptions} from './loadout-options.js?v=20261209-workspace';
+import {createLoadoutOptions} from './loadout-options.js?v=20261209-compact';
 import {setupAcquisition} from './acquisition-ui.js?v=20261209-workspace';
 import {HUNTER_SLOTS as SLOTS,slotType,round,emptyHunter,cleanHunter,equipHunter,hunterFits,hunterTotal,hunterDefault,hunterSettings} from './hunter-core.mjs';
 import {esc,itemIcon,itemTooltip,itemSource,link} from './item-ui.js?v=20261209-workspace';

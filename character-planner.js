@@ -1,5 +1,5 @@
 import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
-import {createLoadoutOptions} from './loadout-options.js?v=20261209-workspace';
+import {createLoadoutOptions} from './loadout-options.js?v=20261209-compact';
 import {itemIcon} from './custom-core.mjs';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 import {formPanel} from './form-panel.js';
