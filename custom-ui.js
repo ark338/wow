@@ -1,5 +1,5 @@
 import {CUSTOM_KEYS,readCustom,saveCustom,snapshotItem,normalizeCustom,fetchSource,esc,itemIcon} from './custom-core.mjs';
-import {itemTooltip,itemSource,link} from './item-ui.js';
+import {itemTooltip,itemSource,link} from './item-ui.js?v=20261209-workspace';
 export function setupCustom({cls,db,names,openModal,storage=localStorage,reload=()=>location.reload(),fetcher=fetch}){
  document.addEventListener('click',e=>{if(e.target.closest('[data-action="custom"]'))open()});
  function open(){

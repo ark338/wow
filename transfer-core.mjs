@@ -1,5 +1,6 @@
 import {CUSTOM_KEYS,validCustomEntries} from './custom-core.mjs';
 import {PLANNING_KEYS,validPlanningSelection} from './loadout-options-core.mjs';
+import {TASK_KEYS,validTaskFilters} from './equipment-tasks-core.mjs?v=20261209-workspace';
 import {HUNTER_SLOTS} from './hunter-core.mjs';
 import {SLOTS} from './hit-core.mjs';
 import {FORM_DEFAULTS} from './form-core.mjs';
@@ -8,7 +9,7 @@ import {tierGuide} from './tier-guide-data.js';
 const specs=['cat','bear','balance','resto'], modes=['pve','pvp'];
 export const DATA_KEYS=['druid-wishlist-v1','druid-owned-v1','druid-tier-progress-v1','druid-routes-v1',
  ...specs.flatMap(s=>modes.flatMap(m=>[`druid-character-v1-${s}-${m}`,`druid-hit-v2-${s}-${m}`])),
- 'hunter-wishlist-v1','hunter-owned-v1','hunter-routes-v1','hunter-tier-progress-v1',...['bm','mm','sv'].flatMap(s=>modes.map(m=>`hunter-character-v1-${s}-${m}`)),...Object.values(CUSTOM_KEYS),...Object.values(PLANNING_KEYS)];
+ 'hunter-wishlist-v1','hunter-owned-v1','hunter-routes-v1','hunter-tier-progress-v1',...['bm','mm','sv'].flatMap(s=>modes.map(m=>`hunter-character-v1-${s}-${m}`)),...Object.values(CUSTOM_KEYS),...Object.values(PLANNING_KEYS),...Object.values(TASK_KEYS)];
 export const UNDO_KEY='druid-transfer-undo-v1';
 const MAX_LENGTH=3000000, tag='DRUID1', tierIds=tierGuide.stages.flatMap(s=>s.steps.map(step=>step.id));
 const fail=message=>{throw new Error(message)};
@@ -21,6 +22,7 @@ const alternatives=(x,slots)=>x===undefined||(fields(x,slots)&&Object.values(x).
 const ids=x=>Array.isArray(x)&&x.length<=5000&&x.every(n=>itemId(n)&&n>0);
 const enumOrMissing=(x,key,values)=>x[key]===undefined||values.includes(x[key]);
 function validValue(key,value){
+ if(Object.values(TASK_KEYS).includes(key))return validTaskFilters(value);
  if(Object.values(PLANNING_KEYS).includes(key))return validPlanningSelection(value,key.startsWith('hunter-')?'hunter':'druid');
  if(Object.values(CUSTOM_KEYS).includes(key))return validCustomEntries(value,key.endsWith('hunter')?'hunter':'druid');
  if(['hunter-wishlist-v1','hunter-owned-v1'].includes(key))return ids(value);

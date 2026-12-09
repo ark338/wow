@@ -2,43 +2,36 @@
 <html lang="zh-CN" data-access-locked>
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101715">
-<title>翡翠梦境 · 无限服德鲁伊装备手册</title><meta name="description" content="中国无限服 PVP 部落，猫、熊、平衡、恢复四系 PVE 与 PVP 装备优先级、游戏式完整属性和获取指南。">
+<title>翡翠梦境 · 无限服德鲁伊装备手册</title><meta name="description" content="中国无限服 PVP 部落，猫、熊、平衡、恢复四系 PVE 与 PVP 角色配装、收藏路线、游戏式完整属性和装备获取任务。">
 <link rel="stylesheet" href="wishlist-routes.css"><link rel="stylesheet" href="equipment-tooltip.css"><link rel="stylesheet" href="character.css"><link rel="stylesheet" href="forms.css"><link rel="stylesheet" href="tier-guide.css">
 <link rel="icon" href="assets/classicon_druid.jpg"><link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="classes.css"><link rel="stylesheet" href="transfer.css"><link rel="stylesheet" href="access.css">
-<link rel="stylesheet" href="acquisition.css?v=20261209-auction-links">
-<link rel="stylesheet" href="loadout-options.css?v=20261209-auction-links">
+<link rel="stylesheet" href="acquisition.css?v=20261209-workspace">
+<link rel="stylesheet" href="loadout-options.css?v=20261209-workspace">
+<link rel="stylesheet" href="equipment-tasks.css?v=20261209-workspace">
 </head>
 <body>
 <section id="access-gate" class="access-gate" aria-label="访问验证"><div class="access-card"><img class="access-emblem" src="assets/classicon_druid.jpg" alt="" width="56" height="56"><p class="eyebrow">THE DRUID'S FIELD GUIDE</p><h1>翡翠梦境</h1><p class="access-subtitle">无限服德鲁伊装备手册<br>输入访问密码，继续你的配装。</p><form id="access-form"><label for="access-password">访问密码</label><input id="access-password" name="password" type="password" autocomplete="current-password" required maxlength="256" aria-describedby="access-message"><label class="access-remember"><input id="access-remember" type="checkbox" checked>在此浏览器记住</label><button id="access-submit" type="submit">进入手册</button><p id="access-message" role="status" aria-live="polite"></p></form><p class="access-note">收藏与配装保存在当前浏览器。进入后可用“备份与迁移”在不同网址之间搬运记录。</p><noscript>请启用 JavaScript 以验证密码并使用装备手册。</noscript></div></section>
 <div id="atlas-app" hidden>
 <nav class="class-switch" aria-label="切换职业"><span>职业手册</span><a href="./" aria-current="page"><img src="assets/classicon_druid.jpg" alt="">德鲁伊</a><a href="hunter.html"><img src="assets/classicon_hunter.jpg" alt="">猎人</a></nav>
-<a class="skip" href="#equipment">跳到装备列表</a>
-<header class="topbar"><a href="#bear/pve/Head" class="brand"><img src="assets/classicon_druid.jpg" alt=""><span>翡翠梦境<small>德鲁伊装备手册</small></span></a><div class="header-context"><span>魔兽世界：无限</span><span class="horde">部落 · PVP 服务器</span><button class="text-button" data-action="method">数据与排名说明</button><div class="account-tools"><button class="text-button" data-action="custom">＋ 添加装备</button><button class="text-button" data-action="transfer">备份与迁移</button><button class="text-button" data-action="lock">锁定</button></div></div></header>
+<a class="skip" href="#character-workspace">跳到角色配装</a>
+<header class="topbar"><a href="#bear/pve/character" class="brand"><img src="assets/classicon_druid.jpg" alt=""><span>翡翠梦境<small>德鲁伊装备手册</small></span></a><div class="header-context"><span>魔兽世界：无限</span><span class="horde">部落 · PVP 服务器</span><button class="text-button" data-action="method">数据与来源</button><div class="account-tools"><button class="text-button" data-action="custom">＋ 添加装备</button><button class="text-button" data-action="transfer">备份与迁移</button><button class="text-button" data-action="lock">锁定</button></div></div></header>
 <main>
-<section class="hero">
-<div class="hero-landscape" aria-hidden="true"><div class="moon"></div><svg viewBox="0 0 900 300" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#547663"/><stop offset="1" stop-color="#162820"/></linearGradient><path id="tree" d="M0 0 18 36H8L31 72H15L42 112H21L53 156H7V188H-7V156H-53L-21 112H-42L-15 72H-31L-8 36H-18Z"/></defs><path d="M0 230Q150 100 300 190T600 175T900 200V300H0" fill="url(#mist)" opacity=".25"/><g fill="#284839" opacity=".55"><use href="#tree" x="400" y="100"/><use href="#tree" x="500" y="130"/><use href="#tree" x="600" y="75"/><use href="#tree" x="710" y="125"/><use href="#tree" x="800" y="40"/></g><g fill="#152c23"><use href="#tree" x="350" y="170"/><use href="#tree" x="470" y="195"/><use href="#tree" x="665" y="150"/><use href="#tree" x="760" y="170"/><use href="#tree" x="870" y="100"/></g></svg><div class="moon-mark">☾</div></div>
-<div class="hero-content"><p class="eyebrow">THE DRUID'S FIELD GUIDE</p><h1>四种形态。<br>每一件，都有来处。</h1><p class="hero-description">从下一件升级，到当前阶段的毕业目标。<br>为中国无限服部落整理的四系装备索引。</p><div class="hero-meta"><span>60 级 · 团本前阶段</span><span>1.60.1.71309</span><span>核对于 2026.12.07</span></div></div>
-</section>
 <section class="workspace" aria-label="装备手册">
-<nav class="guide-tabs" aria-label="手册栏目"><button data-view="tier" aria-pressed="false">T0 / T0.5 指南</button><button data-view="gear" aria-pressed="true">装备排行</button><button data-view="routes" aria-pressed="false">收藏获取路线</button><button data-view="character" aria-pressed="false">角色配装 <span>属性面板</span></button><button data-view="hit" aria-pressed="false">命中与配装替换 <span>整套比较</span></button></nav>
+<nav class="guide-tabs" aria-label="手册栏目"><button data-view="character" aria-pressed="true">角色配装</button><button data-view="tasks" aria-pressed="false">装备获取任务</button></nav>
 <div class="spec-toolbar"><nav class="spec-tabs" role="tablist" aria-label="选择德鲁伊专精"></nav><div class="mode-switch" role="group" aria-label="装备用途"><button data-mode="pve">PVE 副本</button><button data-mode="pvp">PVP 战场</button></div></div>
 <div class="scope-strip"><span class="scope-icon">✦</span><p id="scope-text"></p><button class="text-button" data-action="method">查看依据</button></div>
-<div class="workspace-body">
-<aside class="sidebar"><div class="sidebar-heading"><span>装备部位</span><span id="slot-count"></span></div><nav id="slots" aria-label="装备部位"></nav><div class="sidebar-rule"></div><button class="overview-button guide-extra" data-action="review">复核与配装依据</button><button class="overview-button guide-extra" data-action="t05-guide">T0 → T0.5 任务与掉落</button><button class="overview-button guide-extra" data-action="future">后续／待核实预览</button><button class="collection-button" data-action="wishlist"><span>◇ 我的获取清单</span><b id="wish-count">0</b></button><button class="overview-button" data-action="overview">全身配装总览</button><p class="sidebar-note">记录保存在当前浏览器<br><button class="text-button" data-action="transfer">导出／导入全部记录</button></p></aside>
-<section class="equipment" id="equipment" tabindex="-1"><div class="equipment-header"><div><p class="eyebrow" id="spec-label"></p><h2 id="slot-title">正在载入装备…</h2><p class="subtle" id="slot-subtitle"></p></div><button class="outline-button" data-action="overview">查看全身</button></div>
-<div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索装备、Boss、任务或物品 ID" aria-label="搜索全部部位装备"><kbd>/</kbd></label><label class="source-select"><span class="sr-only">获取方式</span><select id="source-filter"><option value="all">所有获取方式</option><option value="副本掉落">副本相关（含任务）</option><option value="任务奖励">任务奖励（含职业／T0.5）</option><option>T0.5 任务</option><option>专业制造</option><option>雷亚尔兑换</option><option>商人兑换</option><option>荣誉兑换</option><option>职业任务</option><option>世界掉落</option><option>世界掉落／拍卖行</option></select></label><label class="check-label"><input type="checkbox" id="profession-filter">隐藏专业自制</label></div>
-<div id="ranking-note" class="ranking-note"></div><div id="results" aria-live="polite"></div>
-<div class="reading-note"><span>◇</span><p><strong>装备搭配比单件名次更重要。</strong> 命中上限、套装效果与战斗场景会改变收益。戒指和饰品各选两件，留意“唯一”限制；收藏不代表已装备。</p></div>
-</section></div>
-<section id="character-panel" hidden aria-label="角色配装与装备属性"></section>
-<section id="tier-panel" hidden aria-label="野性之心掉落和狂野之心升级任务"></section>
+<div id="app-error" hidden role="alert"></div>
+<section id="character-workspace" tabindex="-1" aria-label="角色配装与收藏">
+<nav class="character-subtabs" aria-label="角色配装子栏目"><button data-view="character" aria-pressed="true">配装与获取规划</button><button data-view="routes" aria-pressed="false">收藏清单 <small id="wish-count">0</small></button></nav>
+<section id="character-panel" aria-label="角色配装与装备属性"></section>
 <section id="routes-panel" hidden aria-label="收藏装备获取路线"></section>
-<section id="hit-panel" hidden aria-label="命中与配装替换"></section>
+</section>
+<section id="tasks-panel" hidden aria-label="装备获取任务与前置条件"></section>
 </section>
 <footer><span>翡翠梦境 <i> / </i> 中国无限服 · 部落</span><span>游戏图标与物品资料 © Blizzard Entertainment · 非官方个人手册</span><button class="text-button" data-action="method">资料来源</button></footer>
 </main>
 <dialog id="modal"><div class="modal-top"><h2 id="modal-title"></h2><button class="icon-button" data-action="close" aria-label="关闭">×</button></div><div id="modal-content"></div></dialog><div id="toast" role="status" aria-live="polite"></div>
 </div>
-<script type="module" src="access.js?v=20261209-auction-links"></script>
+<script type="module" src="access.js?v=20261209-workspace"></script>
 </body></html>

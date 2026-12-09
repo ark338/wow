@@ -1,4 +1,4 @@
-import {acquisitionActions,auctionLink} from './acquisition-ui.js';
+import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261209-workspace';
 import {esc,itemIcon} from './custom-core.mjs';
 import {equipmentSetMarkup} from './equipment-tooltip.js';
 export {esc,itemIcon};
