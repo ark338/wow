@@ -12,7 +12,7 @@ export function readPlanningScopes(storage,{cls,names,spec,mode,activePlan,norma
  return Object.entries(names).flatMap(([s,name])=>['pve','pvp'].map(m=>{
   const isCurrent=s===spec&&m===mode;let raw=activePlan;
   if(!isCurrent){try{raw=JSON.parse(storage.getItem(`${cls}-character-v1-${s}-${m}`)||'null')}catch{raw=null;}}
-  return {id:s+'-'+m,spec:s,specName:name,mode,label:name+' '+m.toUpperCase(),isCurrent,plan:normalize(raw||{})};
+  return {id:s+'-'+m,spec:s,specName:name,mode:m,label:name+' '+m.toUpperCase(),isCurrent,plan:normalize(raw||{})};
  }));
 }
 export function mergePlannedItems(scopes,slots,{scopeIds=scopes.map(s=>s.id),choices=[0,1,2]}={}){
