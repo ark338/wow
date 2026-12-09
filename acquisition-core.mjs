@@ -17,6 +17,10 @@ export function questCommands(ids,maxBytes=255){
  if(part.length)out.push(questCommand(part));return out;
 }
 export function isCrafted(i){return /制造|制作/.test(i.source?.kind||'');}
+export function canAuction(i){
+ if(!i||!Number.isSafeInteger(Number(i.id))||Number(i.id)<1||i.binding==='拾取后绑定')return false;
+ return isCrafted(i)||['装备后绑定','使用后绑定','不绑定'].includes(i.binding);
+}
 export function questIds(i){
  const cached=i.source?.questIds;
  if(cached?.length)return cached.filter(Number.isSafeInteger);

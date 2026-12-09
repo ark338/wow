@@ -1,11 +1,14 @@
 import {esc} from './custom-core.mjs';
-import {auctionUrl,questCommands,isCrafted,questIds} from './acquisition-core.mjs';
+import {auctionUrl,questCommands,isCrafted,canAuction,questIds} from './acquisition-core.mjs';
 const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 let ctx=null,promise=null;
 const data=()=>promise||(promise=fetch('acquisition-data.json').then(r=>{if(!r.ok)throw Error('获取资料暂不可用');return r.json()}).catch(e=>{promise=null;throw e}));
+export const auctionLink=(i,label='国服无限服 PVP · 部落查价')=>canAuction(i)?`<a class="acquisition-auction" data-auction-item="${Number(i.id)}" href="${esc(auctionUrl(i.id))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
 export function acquisitionActions(i){
- if(!i)return '';if(i.custom&&!ctx?.db?.items[i.id])return '<p class="subtle">保存此装备后，可查看任务链和材料查价。</p>';const task=/任务/.test(i.source?.kind||'');
- return `<div class="acquisition-actions">${isCrafted(i)?`${i.binding==='拾取后绑定'?'':link(auctionUrl(i.id),'国服 PVP · 部落查价')}<button class="text-button" data-acquisition-craft="${i.id}">${i.binding==='拾取后绑定'?'制作材料查价':'制作材料与查价'}</button>`:''}${task?`<button class="text-button" data-acquisition-quest="${i.id}">任务链 · 声望 · /run 查询</button>`:''}</div>`;
+ if(!i)return '';const market=auctionLink(i);
+ if(i.custom&&!ctx?.db?.items[i.id])return `${market?`<div class="acquisition-actions">${market}</div>`:''}<p class="subtle">保存此装备后，可查看任务链和材料查价。</p>`;
+ const task=/任务/.test(i.source?.kind||''),craft=isCrafted(i);if(!market&&!task&&!craft)return '';
+ return `<div class="acquisition-actions">${market}${craft?`<button class="text-button" data-acquisition-craft="${i.id}">${i.binding==='拾取后绑定'?'制作材料查价':'制作材料与查价'}</button>`:''}${task?`<button class="text-button" data-acquisition-quest="${i.id}">任务链 · 声望 · /run 查询</button>`:''}</div>`;
 }
 export const tierQuestButton=stage=>`<button class="outline-button" data-acquisition-tier="${stage}">本阶段完整任务链与 /run 查询</button>`;
 const titleOf=(d,id)=>`${d.quests[id]?.name||'任务'} #${id}`;
