@@ -16,6 +16,7 @@ const fields=(x,keys)=>object(x)&&Object.keys(x).every(k=>keys.includes(k));
 const num=(x,max=100000)=>Number.isFinite(x)&&x>=0&&x<=max;
 const itemId=x=>Number.isSafeInteger(x)&&x>=0&&x<=10000000;
 const loadout=x=>fields(x,SLOTS)&&Object.values(x).every(itemId);
+const alternatives=(x,slots)=>x===undefined||(fields(x,slots)&&Object.values(x).every(a=>Array.isArray(a)&&a.length===2&&a.every(itemId)));
 const ids=x=>Array.isArray(x)&&x.length<=5000&&x.every(n=>itemId(n)&&n>0);
 const enumOrMissing=(x,key,values)=>x[key]===undefined||values.includes(x[key]);
 function validValue(key,value){
@@ -23,7 +24,7 @@ function validValue(key,value){
  if(['hunter-wishlist-v1','hunter-owned-v1'].includes(key))return ids(value);
  if(key==='hunter-tier-progress-v1')return Array.isArray(value)&&value.length<=200&&value.every(id=>tierIds.includes(id));
  if(key==='hunter-routes-v1')return fields(value,['category','hideOwned','includeBases','spec','mode'])&&enumOrMissing(value,'category',['all','dungeon','quest','other'])&&enumOrMissing(value,'spec',['all','bm','mm','sv'])&&enumOrMissing(value,'mode',['all',...modes])&&['hideOwned','includeBases'].every(k=>value[k]===undefined||typeof value[k]==='boolean');
- if(key.startsWith('hunter-character-')){const ld=x=>fields(x,HUNTER_SLOTS)&&Object.values(x).every(itemId);if(!fields(value,['current','baseline','label','settings'])||!ld(value.current)||(value.baseline!=null&&!ld(value.baseline))||(value.label!==undefined&&(typeof value.label!=='string'||value.label.length>160)))return false;const v=value.settings;return fields(v,['target','hitTalent','trapTalent','external','customCap'])&&['raid','player','custom'].includes(v.target)&&[0,1,2,3].includes(v.hitTalent)&&[0,1,2].includes(v.trapTalent)&&num(v.external,30)&&num(v.customCap,30);}
+ if(key.startsWith('hunter-character-')){const ld=x=>fields(x,HUNTER_SLOTS)&&Object.values(x).every(itemId);if(!fields(value,['current','baseline','label','settings','alternatives'])||!alternatives(value.alternatives,HUNTER_SLOTS)||!ld(value.current)||(value.baseline!=null&&!ld(value.baseline))||(value.label!==undefined&&(typeof value.label!=='string'||value.label.length>160)))return false;const v=value.settings;return fields(v,['target','hitTalent','trapTalent','external','customCap'])&&['raid','player','custom'].includes(v.target)&&[0,1,2,3].includes(v.hitTalent)&&[0,1,2].includes(v.trapTalent)&&num(v.external,30)&&num(v.customCap,30);}
 
  if(['druid-wishlist-v1','druid-owned-v1'].includes(key))return ids(value);
  if(key==='druid-tier-progress-v1')return Array.isArray(value)&&value.length<=200&&value.every(id=>tierIds.includes(id));
@@ -31,7 +32,7 @@ function validValue(key,value){
   enumOrMissing(value,'category',['all','dungeon','quest','other'])&&enumOrMissing(value,'spec',['all',...specs])&&enumOrMissing(value,'mode',['all',...modes])&&
   ['hideOwned','includeBases'].every(k=>value[k]===undefined||typeof value[k]==='boolean');
  if(key.startsWith('druid-character-')){
-  if(!fields(value,['current','baseline','label','form'])||!loadout(value.current)||(value.baseline!=null&&!loadout(value.baseline))||
+  if(!fields(value,['current','baseline','label','form','alternatives'])||!alternatives(value.alternatives,SLOTS)||!loadout(value.current)||(value.baseline!=null&&!loadout(value.baseline))||
    (value.label!==undefined&&(typeof value.label!=='string'||value.label.length>160)))return false;
   const f=value.form;if(f===undefined)return true;
   return fields(f,Object.keys(FORM_DEFAULTS))&&enumOrMissing(f,'form',['humanoid','direBear','cat','moonkin'])&&
@@ -87,6 +88,7 @@ export function mergeRecords(local,incoming,mode='merge'){
  if(!['merge','replace'].includes(mode))fail('请选择有效的导入方式。');
  const next=mode==='replace'?structuredClone(incoming):{...structuredClone(local),...structuredClone(incoming)};
  if(mode==='merge')for(const key of ['druid-wishlist-v1','druid-owned-v1','druid-tier-progress-v1','hunter-wishlist-v1','hunter-owned-v1','hunter-tier-progress-v1'])if(incoming[key])next[key]=[...new Set([...(local[key]||[]),...incoming[key]])];
+ if(mode==='merge')for(const key of Object.keys(incoming).filter(k=>k.includes('-character-')))if(incoming[key].alternatives===undefined&&local[key]?.alternatives!==undefined)next[key].alternatives=structuredClone(local[key].alternatives);
  if(mode==='merge')for(const key of Object.values(CUSTOM_KEYS))if(incoming[key]){const map=new Map((local[key]||[]).map(e=>[e.id,e]));for(const e of incoming[key])map.set(e.id,e);next[key]=[...map.values()];}
  validateRecords(next);return next;
 }
