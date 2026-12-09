@@ -1,10 +1,10 @@
 import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
-import {createLoadoutOptions} from './loadout-options.js?v=20261209-compact';
+import {createLoadoutOptions} from './loadout-options.js?v=20261209-planning';
 import {setupAcquisition} from './acquisition-ui.js?v=20261209-workspace';
 import {HUNTER_SLOTS as SLOTS,slotType,round,emptyHunter,cleanHunter,equipHunter,hunterFits,hunterTotal,hunterDefault,hunterSettings} from './hunter-core.mjs';
-import {esc,itemIcon,itemTooltip,itemSource,link} from './item-ui.js?v=20261209-workspace';
+import {esc,itemIcon,itemTooltip,itemSource,link} from './item-ui.js?v=20261209-planning';
 import {applyCustom,readCustom,installCustomRoutes} from './custom-core.mjs';
-import {setupCustom} from './custom-ui.js?v=20261209-workspace';
+import {setupCustom} from './custom-ui.js?v=20261209-planning';
 import {setupTransfer} from './transfer-ui.js?v=20261209-direct';
 import {setupSetTooltips} from './set-tooltips.js';
 import {setupEquipmentHover} from './equipment-tooltip.js';
