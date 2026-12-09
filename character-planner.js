@@ -1,4 +1,4 @@
-import {cleanAlternatives} from './loadout-options-core.mjs';
+import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
 import {createLoadoutOptions} from './loadout-options.js';
 import {itemIcon} from './custom-core.mjs';
 import {setupEquipmentHover} from './equipment-tooltip.js';
@@ -26,7 +26,8 @@ export function createCharacterPlanner(db,hd,{toast,tooltip,openHit,getOwned=()=
  const key=()=>`druid-character-v1-${spec}-${mode}`;
  const slotName=s=>db.slots[slotType(s)]+(/[12]$/.test(s)?' '+s.slice(-1):'');
  const allowed=(slot,id)=>!!db.items[id]&&!db.items[id].future&&!db.items[id].sourcePending&&(!db.items[id].classes?.length||db.items[id].classes.includes('druid'))&&hd.items[id]?.slot===slotType(slot);
- const choices=createLoadoutOptions({root,db,slots:SLOTS,slotName,allowed,getPlan:()=>plan,getOwned,meta:routes,onDetail:showDetail,toast,render,onSelect:slot=>{selected=slot;query='';render(true);root.querySelector('#character-picker-title')?.focus({preventScroll:true});},onAlternatives:next=>{undo=structuredClone(plan);plan.alternatives=next;save();render();},onEquip:(slot,id)=>{selected=slot;const r=equipItem(plan.current,slot,id,db,hd);if(r.errors.length)toast(r.errors.join('；'));else change(r.next,`已换上 ${db.items[id].name}${r.removed.length?'；已卸下 '+r.removed.map(slotName).join('、'):''}`);}});
+ const planningScopes=()=>readPlanningScopes(localStorage,{cls:'druid',names,spec,mode,activePlan:plan,normalize:raw=>{const current=cleanLoadout(raw.current,db,hd);return {current,alternatives:cleanAlternatives(raw.alternatives,current,SLOTS,allowed)};}});
+ const choices=createLoadoutOptions({root,db,slots:SLOTS,slotName,allowed,getPlan:()=>plan,cls:'druid',getPlanningScopes:planningScopes,getOwned,meta:routes,onDetail:showDetail,toast,render,onSelect:slot=>{selected=slot;query='';render(true);root.querySelector('#character-picker-title')?.focus({preventScroll:true});},onAlternatives:next=>{undo=structuredClone(plan);plan.alternatives=next;save();render();},onEquip:(slot,id)=>{selected=slot;const r=equipItem(plan.current,slot,id,db,hd);if(r.errors.length)toast(r.errors.join('；'));else change(r.next,`已换上 ${db.items[id].name}${r.removed.length?'；已卸下 '+r.removed.map(slotName).join('、'):''}`);}});
  const settings=()=>({purpose:spec==='resto'?'healing':spec==='balance'?'spell':'melee',target:mode==='pvp'?'player':'level62',talent:0,external:0,customCap:6,locks:[]});
  function save(){try{localStorage.setItem(key(),JSON.stringify(plan))}catch{toast('浏览器暂时无法保存，本次配装仍可使用。')}}
  function load(){

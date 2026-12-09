@@ -1,4 +1,30 @@
 export const CHOICE_LABELS=['已穿戴','第二选择','第三选择'];
+export const PLANNING_KEYS={druid:'druid-acquisition-plan-v1',hunter:'hunter-acquisition-plan-v1'};
+export const PLANNING_SCOPES={druid:['cat','bear','balance','resto'],hunter:['bm','mm','sv']};
+export function validPlanningSelection(value,cls){
+ const ids=(PLANNING_SCOPES[cls]||[]).flatMap(s=>['pve','pvp'].map(m=>s+'-'+m));
+ return !!value&&Object.getPrototypeOf(value)===Object.prototype&&Object.keys(value).every(k=>['scopes','choices'].includes(k))&&
+  (value.scopes===null||(Array.isArray(value.scopes)&&value.scopes.length<=ids.length&&new Set(value.scopes).size===value.scopes.length&&value.scopes.every(id=>ids.includes(id))))&&
+  Array.isArray(value.choices)&&value.choices.length<=3&&new Set(value.choices).size===value.choices.length&&value.choices.every(n=>[0,1,2].includes(n));
+}
+// Read only the selected class's saved character records; never replace missing plans with recommendations.
+export function readPlanningScopes(storage,{cls,names,spec,mode,activePlan,normalize}){
+ return Object.entries(names).flatMap(([s,name])=>['pve','pvp'].map(m=>{
+  const isCurrent=s===spec&&m===mode;let raw=activePlan;
+  if(!isCurrent){try{raw=JSON.parse(storage.getItem(`${cls}-character-v1-${s}-${m}`)||'null')}catch{raw=null;}}
+  return {id:s+'-'+m,spec:s,specName:name,mode,label:name+' '+m.toUpperCase(),isCurrent,plan:normalize(raw||{})};
+ }));
+}
+export function mergePlannedItems(scopes,slots,{scopeIds=scopes.map(s=>s.id),choices=[0,1,2]}={}){
+ const included=new Set(scopeIds),result=new Map();
+ for(const scope of scopes){if(!included.has(scope.id))continue;
+  for(const [id,roles] of plannedItems(scope.plan,slots,{choices})){
+   if(!result.has(id))result.set(id,[]);
+   result.get(id).push(...roles.map(r=>({...r,scopeId:scope.id,scopeLabel:scope.label})));
+  }
+ }
+ return result;
+}
 export function cleanAlternatives(raw,current,slots,allowed){
  const out={};for(const slot of slots){const seen=new Set([current?.[slot]||0]);out[slot]=[0,1].map(n=>{const id=raw?.[slot]?.[n];if(!Number.isSafeInteger(id)||id<=0||seen.has(id)||!allowed(slot,id))return 0;seen.add(id);return id;});}return out;
 }
