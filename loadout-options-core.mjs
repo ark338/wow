@@ -16,6 +16,6 @@ export function alternativesAfterEquip(raw,current,next,slots,allowed){
  for(const slot of slots){if(current[slot]===next[slot]||!next[slot])continue;const n=result[slot].indexOf(next[slot]);if(n>=0)result[slot][n]=current[slot]||0;}
  return cleanAlternatives(result,next,slots,allowed);
 }
-export function plannedItems(plan,slots,{choice='all'}={}){
- const found=new Map();for(const slot of slots){const ids=[plan.current[slot],...(plan.alternatives?.[slot]||[])];for(let n=0;n<3;n++){const id=ids[n];if(!id||(choice!=='all'&&Number(choice)!==n))continue;if(!found.has(id))found.set(id,[]);found.get(id).push({slot,choice:n});}}return found;
+export function plannedItems(plan,slots,{choices=[0,1,2]}={}){
+ const included=new Set(choices),found=new Map();for(const slot of slots){const ids=[plan.current[slot],...(plan.alternatives?.[slot]||[])];for(let n=0;n<3;n++){const id=ids[n];if(!id||!included.has(n))continue;if(!found.has(id))found.set(id,[]);found.get(id).push({slot,choice:n});}}return found;
 }
