@@ -6,7 +6,7 @@ import {applyCustom,readCustom,itemIcon,installCustomRoutes} from './custom-core
 import {createWishlistRoutes} from './wishlist-routes.js?v=20261209-workspace';
 import {acquisitionEntries} from './routes-core.mjs';
 import {equipmentSetMarkup} from './equipment-tooltip.js';
-import {createCharacterPlanner} from './character-planner.js?v=20261209-workspace';
+import {createCharacterPlanner} from './character-planner.js?v=20261209-form-column';
 import {setupSetTooltips} from './set-tooltips.js';
 import {setupTransfer} from './transfer-ui.js?v=20261209-workspace';
 const $=s=>document.querySelector(s);
