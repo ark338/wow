@@ -1,3 +1,4 @@
+import {conditionalAlternativesMarkup} from './recommendation-ui.mjs?v=20261210-alternatives';
 import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
 import {createLoadoutOptions} from './loadout-options.js?v=20261210-handbook';
 import {itemIcon} from './custom-core.mjs';
@@ -66,6 +67,8 @@ export function createCharacterPlanner(db,hd,{toast,tooltip,getWish=()=>new Set(
    const preview=['Armor','Stamina','Hit',spec==='balance'?'Spell Power':spec==='resto'?'Healing':'Attack Power','Agility','Intellect'].filter(k=>changes[k]).slice(0,3).map(k=>`${statNames[k]} ${difference(k,changes[k])}`).join(' · ');
    return `<article class="character-choice ${on?'equipped':''} q-${esc(i.quality)}"><div class="character-choice-main"><button class="item-icon" data-action="detail" data-id="${id}" data-gear-hover="${id}" aria-label="查看${esc(i.name)}属性"><img src="${icon(i)}" alt="" loading="lazy" width="40" height="40"></button><div><b>${esc(i.name)}</b><small title="${esc(rank?.reason||'')}">${rank?`本专精参考 #${rank.rank}`:'跨专精备选'}${s.Hit?' · 命中 '+fmt('Hit',s.Hit):''}${i.incompleteStats?' · 随机后缀未计入':''}</small><p title="${esc(i.source.route?.location||i.source.text)}">${esc(i.source.text)}</p><div class="character-choice-actions"><button class="text-button character-favorite" data-action="favorite" data-id="${id}" aria-pressed="${getWish().has(id)}">${getWish().has(id)?'★ 已收藏':'☆ 收藏'}</button><label class="picker-owned"><input type="checkbox" data-owned="${id}" aria-label="${esc(i.name)}：已获得" ${getOwned().has(id)?'checked':''}>已获得</label></div></div><button class="character-equip" data-character-equip="${id}" ${on||(choices.target?plan.current[selected]===id:attempt.errors.length)?'disabled':''}>${on?(choices.target?'已选择':'已装备'):(choices.target?'设为'+choices.label:'装备')}</button></div>${!choices.target&&!on&&preview?`<p class="character-choice-delta">换上后：${preview}</p>`:''}${!choices.target&&attempt.errors.length?`<p class="character-choice-conflict">${attempt.errors.map(esc).join('；')}</p>`:''}</article>`;
   }).join('')||'<p class="character-help">没有匹配的装备，试试其他关键词或候选范围。</p>';
+  const conditional=conditionalAlternativesMarkup(db,spec,mode,selected,query,getWish(),getOwned());
+  if(conditional){if(!ids.length)root.querySelector('.character-choices').innerHTML='';root.querySelector('.character-choices').insertAdjacentHTML('beforeend',conditional);}
  }
  function render(resetChoices=false,resetStats=false){
   const statsScroll=resetStats?0:root.querySelector('.character-stats')?.scrollTop||0;

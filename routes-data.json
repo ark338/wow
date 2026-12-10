@@ -1265,6 +1265,50 @@
       "note": "来源按当前猎人资料表；未核实常规路线与稀有标记，请以副本地图为准。",
       "url": "https://wowhandbook.com/zh/zones/dungeons/alcaz-prison/",
       "category": "dungeon"
+    },
+    "剜眼者": {
+      "name": "剜眼者",
+      "destination": "黑石深渊",
+      "category": "dungeon",
+      "route": "optional",
+      "type": "random",
+      "order": 20,
+      "location": "法律之环／秩序竞技场",
+      "note": "可选竞技场事件随机首领，非稀有野外刷新；只有随机到剜眼者时才有此腰带掉落机会。",
+      "url": "https://wuxianwow.com/npc/9029"
+    },
+    "迅影护腕 · 黑石塔小怪": {
+      "name": "黑石塔小怪（迅影护腕）",
+      "destination": "黑石塔 · 分区待核实",
+      "category": "dungeon",
+      "route": "unknown",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪，具体分区与掉率待核实",
+      "note": "国服物品来源记录的小怪掉落；不是固定首领专属。装备后绑定，可在拍卖行买未绑定件。",
+      "url": "https://wuxianwow.com/item/16710"
+    },
+    "迅影护腕 · 通灵学院小怪": {
+      "name": "通灵学院小怪（迅影护腕）",
+      "destination": "通灵学院",
+      "category": "dungeon",
+      "route": "unknown",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪，具体分区与掉率待核实",
+      "note": "国服物品来源记录的小怪掉落；不是固定首领专属。装备后绑定，可在拍卖行买未绑定件。",
+      "url": "https://wuxianwow.com/item/16710"
+    },
+    "迅影护腕 · 斯坦索姆小怪": {
+      "name": "斯坦索姆小怪（迅影护腕）",
+      "destination": "斯坦索姆 · 分区待核实",
+      "category": "dungeon",
+      "route": "unknown",
+      "type": "trash",
+      "order": 0,
+      "location": "对应副本小怪，具体分区与掉率待核实",
+      "note": "国服物品来源记录的小怪掉落；不是固定首领专属。装备后绑定，可在拍卖行买未绑定件。",
+      "url": "https://wuxianwow.com/item/16710"
     }
   },
   "items": {
@@ -2229,6 +2273,19 @@
     "276744": {
       "encounters": [
         "烈焰咆哮者 · 奥卡兹监狱"
+      ]
+    },
+    "11686": {
+      "encounters": [
+        "剜眼者"
+      ]
+    },
+    "16710": {
+      "encounters": [
+        "讲师玛丽希亚",
+        "迅影护腕 · 黑石塔小怪",
+        "迅影护腕 · 通灵学院小怪",
+        "迅影护腕 · 斯坦索姆小怪"
       ]
     }
   },

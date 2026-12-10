@@ -1,5 +1,5 @@
-import {recommendationDetails,handbookReview} from './recommendation-ui.mjs?v=20261210-handbook';
-import {createBossLocations} from './boss-locations.js?v=20261210-handbook';
+import {recommendationDetails,handbookReview} from './recommendation-ui.mjs?v=20261210-alternatives';
+import {createBossLocations} from './boss-locations.js?v=20261210-alternatives';
 import {setupAcquisition,acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-handbook';
 import {normalizeView,workspaceHash,readWorkspaceHash} from './workspace-navigation.mjs?v=20261209-direct';
 import {setupCustom} from './custom-ui.js?v=20261210-handbook';
@@ -7,7 +7,7 @@ import {applyCustom,readCustom,itemIcon,installCustomRoutes} from './custom-core
 import {createWishlistRoutes} from './wishlist-routes.js?v=20261210-handbook';
 import {acquisitionEntries} from './routes-core.mjs';
 import {equipmentSetMarkup} from './equipment-tooltip.js';
-import {createCharacterPlanner} from './character-planner.js?v=20261210-handbook';
+import {createCharacterPlanner} from './character-planner.js?v=20261210-alternatives';
 import {setupSetTooltips} from './set-tooltips.js';
 import {setupTransfer} from './transfer-ui.js?v=20261209-direct';
 const $=s=>document.querySelector(s);
@@ -54,7 +54,7 @@ document.addEventListener('change',e=>{if(!e.target.dataset.owned)return;const i
 $('#modal').addEventListener('click',e=>{if(e.target===$('#modal')){const r=$('#modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#modal').close();}});
 window.addEventListener('hashchange',()=>{if(db){readHash();render();}});
 try{
- const loadJSON=async name=>{const r=await fetch(name+'?v=20261210-handbook');if(!r.ok)throw Error(name+' '+r.status);return r.json();};
+ const loadJSON=async name=>{const r=await fetch(name+'?v=20261210-alternatives');if(!r.ok)throw Error(name+' '+r.status);return r.json();};
  const [items,hd,rd,names]=await Promise.all(['data.json','hit-data.json','routes-data.json','stat-names.json'].map(loadJSON));db=items;bossLocations=createBossLocations(db,rd);
  applyCustom(db,hd,readCustom(localStorage,'druid'),names);installCustomRoutes(rd,readCustom(localStorage,'druid'));setupCustom({cls:'druid',db,names,openModal});setupAcquisition({cls:'druid',db,openModal});
  routeEntries=Object.fromEntries(Object.keys(db.items).map(id=>[id,acquisitionEntries(db,rd,Number(id))]));if(rd.baseSet&&!db.sets.some(s=>s.id===rd.baseSet.id))db.sets.push(rd.baseSet);
