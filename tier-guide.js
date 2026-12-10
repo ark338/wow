@@ -1,4 +1,4 @@
-import {tierQuestButton} from './acquisition-ui.js?v=20261209-workspace';
+import {tierQuestButton} from './acquisition-ui.js?v=20261210-handbook';
 import {auctionUrl} from './acquisition-core.mjs';
 import {tierGuide as g} from './tier-guide-data.js';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

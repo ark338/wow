@@ -1,4 +1,4 @@
-import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261209-workspace';
+import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-handbook';
 import {itemIcon} from './custom-core.mjs';
 import {buildRoutes,specLabels} from './routes-core.mjs';
 import {setupEquipmentHover} from './equipment-tooltip.js';

@@ -1243,6 +1243,28 @@
       "note": "常驻首领，非稀有、无需召唤加兹瑞拉；前置《摩沙鲁的预言》取得第二块石板。普通速刷队可能跳过。",
       "url": "https://db.icy-veins.com/wow-forever/quests/3527",
       "category": "dungeon"
+    },
+    "头目图夫": {
+      "name": "头目图夫",
+      "destination": "克罗多克要塞",
+      "category": "dungeon",
+      "type": "unknown",
+      "route": "unknown",
+      "order": 50,
+      "location": "克罗多克要塞 · 具体房间待核实",
+      "note": "国服物品页记录本首领掉落；常规路线与稀有状态未核实，不作猜测。",
+      "url": "https://wuxianwow.com/npc/264773"
+    },
+    "烈焰咆哮者 · 奥卡兹监狱": {
+      "name": "烈焰咆哮者",
+      "destination": "奥卡兹监狱",
+      "route": "unknown",
+      "type": "unknown",
+      "order": 50,
+      "location": "奥卡兹监狱 · 精确分区待核实",
+      "note": "来源按当前猎人资料表；未核实常规路线与稀有标记，请以副本地图为准。",
+      "url": "https://wowhandbook.com/zh/zones/dungeons/alcaz-prison/",
+      "category": "dungeon"
     }
   },
   "items": {
@@ -2193,6 +2215,21 @@
           }
         ]
       }
+    },
+    "13098": {
+      "encounters": [
+        "达基萨斯将军"
+      ]
+    },
+    "286428": {
+      "encounters": [
+        "头目图夫"
+      ]
+    },
+    "276744": {
+      "encounters": [
+        "烈焰咆哮者 · 奥卡兹监狱"
+      ]
     }
   },
   "bases": {
@@ -2734,5 +2771,6 @@
       "https://db.icy-veins.com/wow-forever/quests/4974",
       "https://wowhandbook.com/zh/endgame/t05-upgrade/"
     ]
-  }
+  },
+  "recommendationDate": "2026-12-10"
 }

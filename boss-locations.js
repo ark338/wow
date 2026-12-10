@@ -4,7 +4,7 @@ const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener nor
 const types={normal:'普通首领',rare:'稀有刷新',summon:'需要召唤',trigger:'事件触发',random:'随机首领',unknown:'刷新类型待核实'};
 const routes={main:'常规路线',optional:'非常规／可选路线',tribute:'贡品路线',unknown:'路线待核实'};
 let atlasPromise;
-function loadAtlas(){return atlasPromise ||= fetch('boss-atlas.json?v=20261210-boss-map').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{atlasPromise=null;throw e})}
+function loadAtlas(){return atlasPromise ||= fetch('boss-atlas.json?v=20261210-handbook').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{atlasPromise=null;throw e})}
 function portrait(boss,name){return boss.portrait?`<img class="boss-portrait" src="${esc(boss.portrait)}" alt="${esc(name)}的参考头像" width="64" height="64">`:'<span class="boss-portrait boss-portrait-missing">头像<br>待补充</span>'}
 function mapPanel(record,layerIndex,large=false){
  const {boss,instance,entry}=record,map=instance.maps.find(m=>m.index===Number(layerIndex));

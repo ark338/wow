@@ -2,7 +2,7 @@ import {esc} from './custom-core.mjs';
 import {auctionUrl,questCommands,isCrafted,canAuction,questIds} from './acquisition-core.mjs';
 const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 let ctx=null,promise=null;
-const data=()=>promise||(promise=fetch('acquisition-data.json').then(r=>{if(!r.ok)throw Error('获取资料暂不可用');return r.json()}).catch(e=>{promise=null;throw e}));
+const data=()=>promise||(promise=fetch('acquisition-data.json?v=20261210-handbook').then(r=>{if(!r.ok)throw Error('获取资料暂不可用');return r.json()}).catch(e=>{promise=null;throw e}));
 export const loadAcquisitionData=()=>data();
 export const auctionLink=(i,label='国服无限服 PVP · 部落查价')=>canAuction(i)?`<a class="acquisition-auction" data-auction-item="${Number(i.id)}" href="${esc(auctionUrl(i.id))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
 export function acquisitionActions(i){

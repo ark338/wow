@@ -1,6 +1,6 @@
 import {esc,itemIcon} from './custom-core.mjs';
 import {TASK_KEYS,taskDefaults,validTaskFilters,savedTaskItemIds,taskGroups} from './equipment-tasks-core.mjs?v=20261209-workspace';
-import {loadAcquisitionData,questPanel,auctionLink} from './acquisition-ui.js?v=20261209-workspace';
+import {loadAcquisitionData,questPanel,auctionLink} from './acquisition-ui.js?v=20261210-handbook';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 import {tierGuide} from './tier-guide-data.js';
 export function createEquipmentTasks({db,cls,getWish,getOwned,tooltip,onDetail,toast=()=>{}}){
