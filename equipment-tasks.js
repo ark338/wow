@@ -1,6 +1,6 @@
-import {esc,itemIcon} from './custom-core.mjs?v=20261210-custom-visibility';
+import {esc,itemIcon} from './custom-core.mjs?v=20261210-unified-picker';
 import {TASK_KEYS,taskDefaults,validTaskFilters,savedTaskItemIds,taskGroups} from './equipment-tasks-core.mjs?v=20261209-workspace';
-import {loadAcquisitionData,questPanel,auctionLink} from './acquisition-ui.js?v=20261210-custom-visibility';
+import {loadAcquisitionData,questPanel,auctionLink} from './acquisition-ui.js?v=20261210-unified-picker';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 import {tierGuide} from './tier-guide-data.js';
 export function createEquipmentTasks({db,cls,getWish,getOwned,tooltip,onDetail,toast=()=>{}}){
@@ -21,7 +21,7 @@ export function createEquipmentTasks({db,cls,getWish,getOwned,tooltip,onDetail,t
  async function show(){if(data){render();return;}root.innerHTML='<p class="tasks-loading" role="status">正在载入装备任务…</p>';const token={};pending=token;try{const d=await loadAcquisitionData();if(pending!==token)return;data=d;render();}catch(e){root.innerHTML=`<p class="tasks-loading">${esc(e.message)}</p><button class="outline-button" data-task-retry>重试</button>`;}}
  async function openChain(el){const g=groups.find(g=>g.key===el.dataset.taskChain);if(!g)return;for(const other of root.querySelectorAll('[data-task-chain]'))if(other!==el){other.open=false;other.querySelector('.task-chain-body').innerHTML='';}
   const body=el.querySelector('.task-chain-body');body.innerHTML='<p role="status">正在准备任务链…</p>';let entry=g.entry;
-  try{if(!entry.chains.length&&g.items[0].custom){const {loadCustomQuestChain}=await import('./quest-live.js?v=20261210-custom-visibility');entry=await loadCustomQuestChain(g.items[0],cls,data);}if(!el.isConnected||!el.open)return;
+  try{if(!entry.chains.length&&g.items[0].custom){const {loadCustomQuestChain}=await import('./quest-live.js?v=20261210-unified-picker');entry=await loadCustomQuestChain(g.items[0],cls,data);}if(!el.isConnected||!el.open)return;
    const upgrades=g.items.filter(i=>i.source.upgrade),bases=[...new Map(upgrades.map(i=>[i.source.upgrade.prerequisite.id,i.source.upgrade.prerequisite])).values()];
    const extra=`${[...new Set(g.items.map(i=>i.source.text))].map(t=>`<p class="quest-extra">${esc(t)}</p>`).join('')}${bases.length?`<div class="quest-extra"><b>T0.5 交付底装</b>${bases.map(b=>`<p>${esc(b.name)} · ${esc(b.dropboss)} · ${esc(b.zone)}${b.auction?' · '+auctionLink({id:b.id,binding:'装备后绑定'},'底装查价'):''}</p>`).join('')}<p>还需前序阶段与同阶段其他底装，详见本链任务目标。</p></div>`:''}`;
    body.innerHTML=questPanel(data,entry,g.title,extra);

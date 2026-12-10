@@ -1,5 +1,5 @@
-import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-custom-visibility';
-import {esc,itemIcon} from './custom-core.mjs?v=20261210-custom-visibility';
+import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-unified-picker';
+import {esc,itemIcon} from './custom-core.mjs?v=20261210-unified-picker';
 import {equipmentSetMarkup} from './equipment-tooltip.js';
 export {esc,itemIcon};
 export const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;

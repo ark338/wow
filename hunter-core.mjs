@@ -1,4 +1,4 @@
-import {uniqueGroup,canPlanItem} from './custom-core.mjs?v=20261210-custom-visibility';
+import {uniqueGroup} from './custom-core.mjs?v=20261210-unified-picker';
 export const HUNTER_SLOTS=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2','Weapon','Off Hand','Ranged'];
 export const hunterSettings={target:'raid',hitTalent:0,trapTalent:0,external:0,customCap:8};
 export const slotType=s=>s.replace(/[12]$/,'');
@@ -8,7 +8,6 @@ export function hunterFits(h,slot){return h&&(h.slot===slotType(slot)||(slot==='
 export function validateHunter(loadout,db,hd){const errors=[],ids=new Set(),groups=new Set();
  for(const slot of HUNTER_SLOTS){const id=loadout[slot];if(!id)continue;const i=db.items[id],h=hd.items[id];
   if(!i||!h){errors.push('装备不在当前资料中');continue;}if(!hunterFits(h,slot))errors.push(`${i.name} 不能放入此装备栏`);
-  if(!canPlanItem(i))errors.push(`${i.name} 的阶段或来源待核实；手动模拟前请通过“添加装备”加入个人候选`);
   if(ids.has(id))errors.push(`${i.name} 重复选择；双戒／双饰品采用不同物品 ID`);ids.add(id);
   if(i.classes?.length&&!i.classes.includes('hunter'))errors.push(`${i.name} 有其他职业限制`);
   if(i.uniqueEquipped){if(groups.has(uniqueGroup(i.uniqueEquipped)))errors.push('唯一装备冲突：'+i.uniqueEquipped);groups.add(uniqueGroup(i.uniqueEquipped));}

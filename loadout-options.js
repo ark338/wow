@@ -1,7 +1,7 @@
-import {esc,itemIcon} from './custom-core.mjs?v=20261210-custom-visibility';
+import {esc,itemIcon} from './custom-core.mjs?v=20261210-unified-picker';
 import {CHOICE_LABELS,PLANNING_KEYS,validPlanningSelection,plannedItems,mergePlannedItems,setAlternative,alternativesAfterEquip} from './loadout-options-core.mjs';
 import {buildRoutes} from './routes-core.mjs';
-import {acquisitionActions} from './acquisition-ui.js?v=20261210-custom-visibility';
+import {acquisitionActions} from './acquisition-ui.js?v=20261210-unified-picker';
 const categories={all:'全部来源',dungeon:'副本',quest:'任务',other:'制造／兑换等'};
 const routes={main:'常规线路',optional:'非常规线路',tribute:'贡品路线',unknown:'路线待核'};
 const types={normal:'普通首领',rare:'稀有刷新',summon:'需召唤',trigger:'触发事件',random:'随机事件',chest:'宝箱',trash:'小怪',objective:'任务目标',turnin:'副本内接交',unknown:'类型待核'};

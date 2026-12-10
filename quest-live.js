@@ -1,4 +1,4 @@
-import {fetchSource} from './custom-core.mjs?v=20261210-custom-visibility';
+import {fetchSource} from './custom-core.mjs?v=20261210-unified-picker';
 import {questIds} from './acquisition-core.mjs';
 let indexPromise;
 async function questIndex(){

@@ -1,5 +1,5 @@
-import {SLOTS,slotType,applyChanges,validate} from './hit-core.mjs?v=20261210-custom-visibility';
-import {canPlanItem} from './custom-core.mjs?v=20261210-custom-visibility';
+import {SLOTS,slotType,applyChanges,validate} from './hit-core.mjs?v=20261210-unified-picker';
+import {canPlanItem} from './custom-core.mjs?v=20261210-unified-picker';
 
 export const emptyLoadout=()=>Object.fromEntries(SLOTS.map(s=>[s,0]));
 // Stored/imported values are never allowed to introduce new items or slots.

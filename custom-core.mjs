@@ -4,8 +4,8 @@ export const uniqueGroup=value=>String(value||'').replace(/^装备唯一[:：]?\
 export const SOURCE='https://wuxianwow.com';
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const itemIcon=i=>i.custom?`${SOURCE}/data/icons/${i.iconId}.webp`:'assets/'+i.icon.split('/').pop();
-// A deliberate local addition permits manual simulation, without certifying acquisition.
-export const canPlanItem=i=>!!i&&(!(i.future||i.sourcePending)||i.localAdded===true);
+// Manual planning includes every catalog item; availability gates apply to automatic recommendations.
+export const canPlanItem=i=>!!i;
 const slots={1:'Head',2:'Neck',3:'Shoulder',5:'Chest',6:'Waist',7:'Legs',8:'Feet',9:'Wrist',10:'Hands',11:'Finger',12:'Trinket',13:'Weapon',15:'Ranged',16:'Back',17:'Weapon',20:'Chest',21:'Weapon',22:'Off Hand',23:'Off Hand',26:'Ranged',28:'Relic'};
 const labels={Head:'头部',Neck:'颈部',Shoulder:'肩部',Chest:'胸部',Waist:'腰部',Legs:'腿部',Feet:'脚',Wrist:'手腕',Hands:'手',Finger:'戒指',Trinket:'饰品',Weapon:'主手',Ranged:'远程',Back:'背部','Off Hand':'副手',Relic:'神像'};
 const rawKeys=['id','name','icon','q','ilvl','req','inv','slot','cls','sub','bind','armor','armor_type','weapon_type','stats','dmg','classes','uniq','use','ut','more_use','desc','set','sell','req_spec','event','rep'];

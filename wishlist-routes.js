@@ -1,5 +1,5 @@
-import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-custom-visibility';
-import {itemIcon} from './custom-core.mjs?v=20261210-custom-visibility';
+import {acquisitionActions,auctionLink} from './acquisition-ui.js?v=20261210-unified-picker';
+import {itemIcon} from './custom-core.mjs?v=20261210-unified-picker';
 import {buildRoutes,specLabels} from './routes-core.mjs';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

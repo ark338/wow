@@ -1,5 +1,5 @@
 // 60-level Tauren model. Sources and known boundaries are shown in form-panel.js.
-import {round} from './hit-core.mjs?v=20261210-custom-visibility';
+import {round} from './hit-core.mjs?v=20261210-unified-picker';
 export const FORM_NAMES={humanoid:'人形',direBear:'巨熊',cat:'猎豹',moonkin:'枭兽'};
 export const FORM_DEFAULTS={form:'direBear',heart:0,hide:0,hideRule:'unconfirmed',baseMode:'reference',nakedHealth:null,nakedArmor:null,nakedStamina:null,nakedAgility:null,extraStamina:0,extraAgility:0,extraHealth:0,scaledArmor:0,flatArmor:0,extraDefense:0};
 export function formDefaults(spec='bear'){return {...FORM_DEFAULTS,form:({bear:'direBear',cat:'cat',balance:'moonkin',resto:'humanoid'})[spec]||'humanoid'}}
