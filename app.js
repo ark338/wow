@@ -5,7 +5,7 @@ import {applyCustom,readCustom,itemIcon,installCustomRoutes} from './custom-core
 import {createWishlistRoutes} from './wishlist-routes.js?v=20261209-direct';
 import {acquisitionEntries} from './routes-core.mjs';
 import {equipmentSetMarkup} from './equipment-tooltip.js';
-import {createCharacterPlanner} from './character-planner.js?v=20261209-planning';
+import {createCharacterPlanner} from './character-planner.js?v=20261210-owned';
 import {setupSetTooltips} from './set-tooltips.js';
 import {setupTransfer} from './transfer-ui.js?v=20261209-direct';
 const $=s=>document.querySelector(s);
@@ -48,7 +48,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  if(b.dataset.action==='favorite'&&db.items[id]){wish.has(id)?wish.delete(id):wish.add(id);persist();refreshSaved();if($('#modal').open&&$('#modal-title').textContent===db.items[id].name)showDetail(id);toast(wish.has(id)?'已收藏':'已移出收藏');}
  if(b.dataset.action==='detail'&&db.items[id])showDetail(id);if(b.dataset.action==='close')$('#modal').close();if(['method','review'].includes(b.dataset.action))showMethod();if(b.dataset.action==='wishlist')navigate({view:'routes'});if(b.dataset.action==='export-wish')exportFavorites();
 });
-document.addEventListener('change',e=>{if(!e.target.dataset.owned)return;const id=Number(e.target.dataset.owned);e.target.checked?owned.add(id):owned.delete(id);persist();refreshSaved();});
+document.addEventListener('change',e=>{if(!e.target.dataset.owned)return;const id=Number(e.target.dataset.owned),fromPicker=!!e.target.closest('.character-picker');e.target.checked?owned.add(id):owned.delete(id);persist();refreshSaved();if(fromPicker)$(`.character-picker [data-owned="${id}"]`)?.focus({preventScroll:true});});
 $('#modal').addEventListener('click',e=>{if(e.target===$('#modal')){const r=$('#modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#modal').close();}});
 window.addEventListener('hashchange',()=>{if(db){readHash();render();}});
 try{

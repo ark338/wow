@@ -1,2 +1,2 @@
 import {setupAccess} from './access-ui.js';
-setupAccess({onUnlock:()=>document.body.dataset.class==='hunter'?import('./hunter-app.js?v=20261209-planning'):import('./app.js?v=20261209-planning')});
+setupAccess({onUnlock:()=>document.body.dataset.class==='hunter'?import('./hunter-app.js?v=20261210-owned'):import('./app.js?v=20261210-owned')});
