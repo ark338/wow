@@ -80,3 +80,9 @@
 
 
 两职业“CHOOSE YOUR EQUIPMENT”候选列表现可直接勾选“已获得”，与收藏、获取规划及换装已获得列表同步，支持取消。操作保留搜索和滚动位置，不改变穿戴与备选；获得状态继续随原备份格式迁移。
+
+## 首领地图与头像（2026-12-10）
+
+副本首领掉落装备的详情加入头像和内部地图，支持放大、楼层切换，保留分区及常规／可选／稀有／召唤说明。14 个副本共 33 张地图；135 个来源条目中 103 条有参考头像，92 条有可核对坐标，其余明确标注待补充或待核实。任务奖励、制造和小怪来源不会误作首领掉落。
+
+素材与地图来自[无限图鉴](https://wuxianwow.com/instances)，地图为客户端 3D 场景俯视渲染，部分头像为同种族参考模型。临时位置资料由无限图鉴整理自 [EG Link](https://github.com/JIVESCORP/eg-link-output-wowf) / [Efficient Games](https://efficient.games)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）和 [cMaNGOS](https://github.com/cmangos/classic-db)（[GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html)）。只提取相关编号／坐标并重新换算图框；EG Link 开战位置不等于静止刷新点，cMaNGOS 不是无限服逐点实测。地图与头像按原样缓存，游戏素材版权归暴雪娱乐，仅用于非商业资料手册。[数据、资源来源与校验](boss-atlas.json)。原装备核对日期与浏览器记录不变。

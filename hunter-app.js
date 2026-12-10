@@ -1,3 +1,4 @@
+import {createBossLocations} from './boss-locations.js?v=20261210-boss-map';
 import {cleanAlternatives,readPlanningScopes} from './loadout-options-core.mjs';
 import {createLoadoutOptions} from './loadout-options.js?v=20261209-planning';
 import {setupAcquisition} from './acquisition-ui.js?v=20261209-workspace';
@@ -10,7 +11,7 @@ import {setupSetTooltips} from './set-tooltips.js';
 import {setupEquipmentHover} from './equipment-tooltip.js';
 import {createWishlistRoutes} from './wishlist-routes.js?v=20261209-direct';
 import {normalizeView,workspaceHash,readWorkspaceHash} from './workspace-navigation.mjs?v=20261209-direct';
-let db,hd,rd,routePlanner,hover,plan,gearChoices,state={spec:'mm',mode:'pve',view:'character',selected:'Head'},wish=new Set(),owned=new Set(),undo=null,timer,pickerQuery='';
+let bossLocations,db,hd,rd,routePlanner,hover,plan,gearChoices,state={spec:'mm',mode:'pve',view:'character',selected:'Head'},wish=new Set(),owned=new Set(),undo=null,timer,pickerQuery='';
 const $=s=>document.querySelector(s),specNames={bm:'野兽控制',mm:'射击',sv:'生存'},specIcons={bm:'ability_hunter_beasttaming',mm:'ability_marksmanship',sv:'ability_hunter_swiftstrike'};
 const readSet=key=>{try{return new Set(JSON.parse(localStorage.getItem(key)||'[]').map(Number))}catch{return new Set()}};
 const key=()=>`hunter-character-v1-${state.spec}-${state.mode}`;
@@ -24,7 +25,7 @@ function persistFavorites(){try{localStorage.setItem('hunter-wishlist-v1',JSON.s
 const rankList=()=>db.rankings[state.spec][state.mode];
 const slotName=s=>db.slots[slotType(s)]+(/[12]$/.test(s)?' '+s.slice(-1):'');
 const tooltip=(i,unused=false,loadout=null)=>itemTooltip(db,i,loadout);
-function detail(id){const i=db.items[id]||rd.baseItems[id];if(i)openModal(i.name,`<div class="detail-grid"><div>${itemTooltip(db,i,state.view==='character'?plan.current:null)}</div>${itemSource(i)}</div><button class="outline-button" data-action="favorite" data-id="${id}">${wish.has(id)?'移出收藏':'加入收藏'}</button>`)}
+function detail(id){const i=db.items[id]||rd.baseItems[id];if(i){bossLocations ||= createBossLocations(db,rd);openModal(i.name,`<div class="detail-grid"><div>${itemTooltip(db,i,state.view==='character'?plan.current:null)}</div><div>${itemSource(i)}${bossLocations.slot(i)}</div></div><button class="outline-button" data-action="favorite" data-id="${id}">${wish.has(id)?'移出收藏':'加入收藏'}</button>`);bossLocations.mount(i,$('#modal-content'));}}
 function paperSlot(s){const i=db.items[plan.current[s]];return gearChoices.wrap(s,`<button class="paper-slot ${i?'q-'+i.quality:'paper-empty'} ${state.selected===s?'selected':''}" data-hunter-slot="${s}" data-character-slot="${s}" ${i?`data-gear-hover="${i.id}"`:''} aria-label="${slotName(s)}：${esc(i?.name||'未装备')}"><span class="paper-icon">${i?`<img src="${itemIcon(i)}" alt="" width="36" height="36">`:'◇'}</span><span class="paper-slot-name"><small>${slotName(s)}</small><b>${esc(i?.name||'点击选择')}</b></span></button>`)}
 const statNames={Agility:'敏捷',Strength:'力量',Stamina:'耐力',Intellect:'智力',Spirit:'精神',Armor:'装备护甲','Attack Power':'通用攻击强度','Ranged Attack Power':'远程专属攻强',Hit:'通用命中','Ranged Hit':'远程专属命中','Critical Strike':'通用暴击','Physical Critical Strike':'物理专属暴击','Ranged Critical Strike':'远程专属暴击','Mana per 5 sec':'每 5 秒回蓝','Expertise Rating':'精准等级','Fire Resistance':'火焰抗性','Frost Resistance':'冰霜抗性','Nature Resistance':'自然抗性','Shadow Resistance':'暗影抗性','Arcane Resistance':'奥术抗性','Bonus Armor':'额外护甲'};
 const fmt=(k,n)=>`${round(n)}${/Hit|Critical Strike|Haste/.test(k)?'%':''}`;
