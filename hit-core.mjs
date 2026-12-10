@@ -1,4 +1,4 @@
-import {uniqueGroup} from './custom-core.mjs';
+import {uniqueGroup,canPlanItem} from './custom-core.mjs?v=20261210-custom-visibility';
 // All hit quantities are percentage points, never rating or probabilities.
 export const SLOTS = ['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2','Weapon','Off Hand','Relic'];
 export const slotType = slot => slot.replace(/[12]$/, '');
@@ -14,8 +14,7 @@ export function validate(loadout, db, hd) {
     const id=loadout[slot]; if(!id) continue;
     const i=db.items[id], h=hd.items[id];
     if(!i||!h) {errors.push(`${slot} 的装备不在当前资料中`);continue;}
-    if(i.future) errors.push(`${i.name} 依赖后续团本材料，不属于当前可得配装`);
-    if(i.sourcePending) errors.push(`${i.name} 的当前获取来源尚未核实，不作为可获取方案`);
+    if(!canPlanItem(i)) errors.push(`${i.name} 的阶段或获取来源待核实；如需手动模拟，请先通过“添加装备”加入个人候选`);
     if(h.slot!==slotType(slot)) errors.push(`${i.name} 不能放入这个部位`);
     // Conservative: same-ID pairs are not proposed, including items with no unique flag.
     if(seen.has(id)) errors.push(`${i.name} 被重复选择；本工具采用不同物品 ID 的双戒／双饰品方案`);
@@ -50,6 +49,7 @@ export function evaluate(loadout, settings, db, hd) {
   const warnings=[],choiceGroups=new Map();
   for(const id of Object.values(loadout).filter(Boolean)){
     const item=db.items[id];if(!item)continue;
+    if(item.localAdded&&(item.future||item.sourcePending))warnings.push(`${item.name} 为手动添加的模拟装备，阶段或获取来源仍待核实。`);
     if(item.incompleteStats)warnings.push(`${item.name} 为随机后缀模板，未计入实际后缀属性。`);
     if(item.questChoiceGroup){const group=choiceGroups.get(item.questChoiceGroup)||[];group.push(item.name);choiceGroups.set(item.questChoiceGroup,group);}
   }
@@ -76,7 +76,7 @@ export function makeDefault(spec,mode,db,hd) {
   for(const s of SLOTS) {
     if(s==='Off Hand'&&hd.items[result.Weapon]?.twoHand) continue;
     const choices=db.rankings[spec][mode][slotType(s)]||[];
-    result[s]=choices.find(e=>!db.items[e.id].incompleteStats&&!validate({...result,[s]:e.id},db,hd).length)?.id||0;
+    result[s]=choices.find(e=>!db.items[e.id].future&&!db.items[e.id].sourcePending&&!db.items[e.id].incompleteStats&&!validate({...result,[s]:e.id},db,hd).length)?.id||0;
   }
   return result;
 }

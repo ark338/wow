@@ -1,5 +1,5 @@
-import {FORM_NAMES,formStats} from './form-core.mjs';
-import {total,round} from './hit-core.mjs';
+import {FORM_NAMES,formStats} from './form-core.mjs?v=20261210-custom-visibility';
+import {total,round} from './hit-core.mjs?v=20261210-custom-visibility';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number=n=>Math.round(n).toLocaleString('zh-CN');
 const precise=n=>round(n).toLocaleString('zh-CN');

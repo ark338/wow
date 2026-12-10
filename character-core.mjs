@@ -1,4 +1,5 @@
-import {SLOTS,slotType,applyChanges,validate} from './hit-core.mjs';
+import {SLOTS,slotType,applyChanges,validate} from './hit-core.mjs?v=20261210-custom-visibility';
+import {canPlanItem} from './custom-core.mjs?v=20261210-custom-visibility';
 
 export const emptyLoadout=()=>Object.fromEntries(SLOTS.map(s=>[s,0]));
 // Stored/imported values are never allowed to introduce new items or slots.
@@ -22,6 +23,6 @@ export function equipItem(current,slot,id,db,hd){
 export function itemChoices(slot,spec,mode,db,hd){
  const recommended=db.rankings[spec][mode][slotType(slot)]||[];
  const ranks=new Map(recommended.map(e=>[e.id,e.rank]));
- return Object.keys(hd.items).map(Number).filter(id=>hd.items[id].slot===slotType(slot)&&db.items[id]&&!db.items[id].future&&!db.items[id].sourcePending)
+ return Object.keys(hd.items).map(Number).filter(id=>hd.items[id].slot===slotType(slot)&&canPlanItem(db.items[id]))
   .sort((a,b)=>(ranks.get(a)||999)-(ranks.get(b)||999)||(db.items[b].itemLevel||0)-(db.items[a].itemLevel||0)||a-b);
 }

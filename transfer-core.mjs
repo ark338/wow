@@ -1,9 +1,9 @@
-import {CUSTOM_KEYS,validCustomEntries} from './custom-core.mjs';
+import {CUSTOM_KEYS,validCustomEntries} from './custom-core.mjs?v=20261210-custom-visibility';
 import {PLANNING_KEYS,validPlanningSelection} from './loadout-options-core.mjs';
 import {TASK_KEYS,validTaskFilters} from './equipment-tasks-core.mjs?v=20261209-workspace';
-import {HUNTER_SLOTS} from './hunter-core.mjs';
-import {SLOTS} from './hit-core.mjs';
-import {FORM_DEFAULTS} from './form-core.mjs';
+import {HUNTER_SLOTS} from './hunter-core.mjs?v=20261210-custom-visibility';
+import {SLOTS} from './hit-core.mjs?v=20261210-custom-visibility';
+import {FORM_DEFAULTS} from './form-core.mjs?v=20261210-custom-visibility';
 import {tierGuide} from './tier-guide-data.js';
 
 const specs=['cat','bear','balance','resto'], modes=['pve','pvp'];

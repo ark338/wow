@@ -10,7 +10,7 @@ export function recommendationDetails(db,id,spec,mode){
 }
 export function conditionalAlternatives(db,spec,mode,slot,query=''){
  const key=slot.replace(/[12]$/,'');query=query.trim().toLowerCase();
- return (db.handbookAlternatives?.bySpec?.[spec]?.[mode]?.[key]||[]).filter(e=>['conditional','slot-mismatch'].includes(e.status)).filter(e=>{
+ return (db.handbookAlternatives?.bySpec?.[spec]?.[mode]?.[key]||[]).filter(e=>['conditional','slot-mismatch'].includes(e.status)&&(e.status==='slot-mismatch'||!db.items[e.id]?.localAdded)).filter(e=>{
   const i=db.items[e.id];return i&&(!query||[i.name,i.id,i.source.text,i.source.kind,e.reason].join(' ').toLowerCase().includes(query));
  });
 }

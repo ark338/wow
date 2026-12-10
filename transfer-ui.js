@@ -1,4 +1,4 @@
-import {readRecords,encodeTransfer,decodeTransfer,recordSummary,applyTransfer,hasImportUndo,undoImport} from './transfer-core.mjs?v=20261209-workspace';
+import {readRecords,encodeTransfer,decodeTransfer,recordSummary,applyTransfer,hasImportUndo,undoImport} from './transfer-core.mjs?v=20261210-custom-visibility';
 const summary=r=>{const s=recordSummary(r);return `${s.favorites} 件收藏 · ${s.owned} 件已获得 · ${s.characters} 套角色配装 · ${s.hitPlans} 套旧版命中方案 · ${s.progress} 项任务进度 · ${s.customItems} 件自定义装备`};
 export function setupTransfer({openModal,storage=localStorage,reload=()=>location.reload(),clipboard=()=>navigator.clipboard}){
  document.addEventListener('click',e=>{if(e.target.closest('[data-action="transfer"]'))open()});

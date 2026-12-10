@@ -1,5 +1,5 @@
-import {itemIcon} from './custom-core.mjs';
-import {SLOTS,slotType,round,bounded,capFor,evaluate,delta,applyChanges,makeDefault,candidates,recommend} from './hit-core.mjs';
+import {itemIcon} from './custom-core.mjs?v=20261210-custom-visibility';
+import {SLOTS,slotType,round,bounded,capFor,evaluate,delta,applyChanges,makeDefault,candidates,recommend} from './hit-core.mjs?v=20261210-custom-visibility';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=n=>`${round(n)}%`, sign=n=>(n>0?'+':'')+round(n);
 const names={cat:'猫德',bear:'熊德',balance:'平衡',resto:'恢复'};

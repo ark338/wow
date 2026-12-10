@@ -1,4 +1,4 @@
-import {esc} from './custom-core.mjs';
+import {esc} from './custom-core.mjs?v=20261210-custom-visibility';
 import {auctionUrl,questCommands,isCrafted,canAuction,questIds} from './acquisition-core.mjs';
 const link=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 let ctx=null,promise=null;
@@ -69,7 +69,7 @@ export function setupAcquisition({db,cls,openModal}){
    }
    const i=db.items[b.dataset.acquisitionQuest];if(!i)return;
    let entry=d.items[cls][i.id];
-   if(!entry&&i.custom){const {loadCustomQuestChain}=await import('./quest-live.js');entry=await loadCustomQuestChain(i,cls,d);if(ctx.pending!==token)return;}
+   if(!entry&&i.custom){const {loadCustomQuestChain}=await import('./quest-live.js?v=20261210-custom-visibility');entry=await loadCustomQuestChain(i,cls,d);if(ctx.pending!==token)return;}
    entry||={chains:[],warning:'此物品的部落任务奖励尚未核实。请从获取依据继续查询。'};
    const extra=i.source.upgrade?`<p class="quest-extra">T0.5 第 ${i.source.upgrade.stage} 阶段：先完成前面的解锁，再准备本阶段底装。德鲁伊部分阶段奖励为专精装备包；已解锁部位按页面说明补购。</p>`:'';
    openModal('任务获取详情',questPanel(d,entry,i.name,extra));

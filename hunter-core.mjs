@@ -1,4 +1,4 @@
-import {uniqueGroup} from './custom-core.mjs';
+import {uniqueGroup,canPlanItem} from './custom-core.mjs?v=20261210-custom-visibility';
 export const HUNTER_SLOTS=['Head','Neck','Shoulder','Back','Chest','Wrist','Hands','Waist','Legs','Feet','Finger1','Finger2','Trinket1','Trinket2','Weapon','Off Hand','Ranged'];
 export const hunterSettings={target:'raid',hitTalent:0,trapTalent:0,external:0,customCap:8};
 export const slotType=s=>s.replace(/[12]$/,'');
@@ -8,7 +8,7 @@ export function hunterFits(h,slot){return h&&(h.slot===slotType(slot)||(slot==='
 export function validateHunter(loadout,db,hd){const errors=[],ids=new Set(),groups=new Set();
  for(const slot of HUNTER_SLOTS){const id=loadout[slot];if(!id)continue;const i=db.items[id],h=hd.items[id];
   if(!i||!h){errors.push('装备不在当前资料中');continue;}if(!hunterFits(h,slot))errors.push(`${i.name} 不能放入此装备栏`);
-  if(i.future||i.sourcePending)errors.push(`${i.name} 属于后续阶段或来源待核实，不能用于当前方案`);
+  if(!canPlanItem(i))errors.push(`${i.name} 的阶段或来源待核实；手动模拟前请通过“添加装备”加入个人候选`);
   if(ids.has(id))errors.push(`${i.name} 重复选择；双戒／双饰品采用不同物品 ID`);ids.add(id);
   if(i.classes?.length&&!i.classes.includes('hunter'))errors.push(`${i.name} 有其他职业限制`);
   if(i.uniqueEquipped){if(groups.has(uniqueGroup(i.uniqueEquipped)))errors.push('唯一装备冲突：'+i.uniqueEquipped);groups.add(uniqueGroup(i.uniqueEquipped));}
@@ -26,7 +26,7 @@ export function hunterHit(loadout,settings,hd){const {stats,active}=hunterTotal(
  const talent=clamp(settings.hitTalent,3),external=clamp(settings.external,30),gear=(stats.Hit||0)+(stats['Ranged Hit']||0),hit=round(gear+talent+external);
  return {stats,active,cap,gear:round(gear),talent,external,hit,gap:round(Math.max(0,cap-hit)),over:round(Math.max(0,hit-cap)),melee:round((stats.Hit||0)+(stats['Melee Hit']||0)+talent+external),whiteCap:settings.target==='player'?24:settings.target==='raid'?27:null};
 }
-export function hunterDefault(spec,mode,db,hd){let result=emptyHunter();for(const s of HUNTER_SLOTS){if(s==='Off Hand'&&hd.items[result.Weapon]?.twoHand)continue;const entries=db.rankings[spec][mode][slotType(s)]||[];result[s]=entries.find(e=>!validateHunter({...result,[s]:e.id},db,hd).length)?.id||0;}return result;}
+export function hunterDefault(spec,mode,db,hd){let result=emptyHunter();for(const s of HUNTER_SLOTS){if(s==='Off Hand'&&hd.items[result.Weapon]?.twoHand)continue;const entries=db.rankings[spec][mode][slotType(s)]||[];result[s]=entries.find(e=>!db.items[e.id].future&&!db.items[e.id].sourcePending&&!validateHunter({...result,[s]:e.id},db,hd).length)?.id||0;}return result;}
 export function hunterReplacements(loadout,settings,spec,mode,db,hd){const before=hunterHit(loadout,settings,hd),moves=[],results=[],seen=new Set();
  function check(changes){const next={...loadout,...changes};if(validateHunter(next,db,hd).length)return;const r=hunterHit(next,settings,hd);if(before.gap?r.gap>=before.gap:r.gap||r.over>=before.over)return;const k=JSON.stringify(changes);if(seen.has(k))return;seen.add(k);const lost=before.active.filter(b=>!r.active.some(a=>a.key===b.key)).map(b=>b.name+' '+b.threshold+'件');results.push({changes,next,result:r,lost});}
  const hitSetIds=new Set(hd.sets.filter(s=>s.bonuses.some(b=>(b[2]||[]).some(([k])=>k==='Hit'))).flatMap(s=>s.items));
